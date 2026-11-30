@@ -1,11 +1,11 @@
 {
  "scenes": "S05, S06 and S07 (all real Edits footage)",
  "range_s": [
-  23.4,
-  44.6
+  28.5667,
+  42.4333
  ],
- "frames_scanned": 636,
- "frames_showing_placeholder": 363,
+ "frames_scanned": 417,
+ "frames_showing_placeholder": 324,
  "token_like_hits": [],
  "pass": true
 }
