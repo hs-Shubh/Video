@@ -1,4 +1,5 @@
 # Builds the HyperFrames project from timeline.json (voice timing), mouth cues and the beat grid.
+# 12-beat Edits-only version. V4 "7 worlds" visual approach.
 import json, os, re, random, math
 from hf_common import *
 import hf_scenes as S
@@ -8,13 +9,51 @@ REEL = ROOT + "/reel"
 FPS = 30
 F = 1 / FPS
 T = json.load(open(ROOT + "/timeline.json"))
-TOTAL = T["total"]
-LEAD = T["lead_in"]
-WORDS = T["words"]
+TOTAL = T["total_duration"]
+WORDS_RAW = T["words"]
 BEATS = {b["id"]: b for b in T["beats"]}
 ORDER = [b["id"] for b in T["beats"]]
-SIL = [(3.87, 4.24), (5.63, 6.00), (6.25, 6.62), (10.87, 11.25), (12.50, 12.85), (18.92, 19.25), (20.05, 20.32), (20.93, 21.24), (22.37, 22.77), (23.59, 23.97), (28.75, 29.10), (29.80, 30.15), (34.46, 34.74), (36.71, 37.09), (37.90, 38.20), (43.61, 43.97), (44.77, 45.08), (45.86, 46.13), (47.27, 47.63), (48.25, 48.50), (49.06, 49.41), (50.12, 50.45), (52.55, 52.84), (56.86, 57.13), (58.75, 59.01), (63.56, 63.84), (70.06, 70.33), (75.29, 75.55), (76.88, 77.15), (79.36, 79.71), (80.22, 80.51), (81.13, 81.38), (86.42, 86.70), (91.25, 91.53), (95.86, 96.12), (99.86, 100.14), (101.82, 102.10)]
-SIL_R = [(a + LEAD, b + LEAD) for a, b in SIL]
+
+# --- synthesise hl (highlight) and punct (trailing punctuation) on each word ---
+# Highlighted words: the CAPS words from the voice script
+HL_WORDS = {
+    "B01": {"bolkar"},
+    "B02": {"ek", "prompt", "apne", "aap"},
+    "B03": {"apple", "silicon", "atak"},
+    "B04": {"chaar", "download", "switch", "on", "copy-paste", "check", "bas"},
+    "B05": {"download", "sign", "in"},
+    "B06": {"settings", "automation", "on", "copy"},
+    "B07": {"copy", "terminal", "enter", "poora"},
+    "B08": {"tools", "connected", "ho"},
+    "B09": {"maza"},
+    "B10": {"tweak", "post"},
+    "B11": {"teen", "ek", "poora", "do", "terminal", "project"},
+    "B12": {"guide", "edit", "claude"},
+}
+
+WORDS = []
+for w in WORDS_RAW:
+    nw = dict(w)
+    nw["text"] = w["word"]
+    nw["t0"] = w["start"]
+    nw["t1"] = w["end"]
+    nw["hl"] = w["word"].lower() in HL_WORDS.get(w["beat"], set())
+    nw["punct"] = ""
+    WORDS.append(nw)
+
+# Assign punctuation from beat text (periods, question marks, commas, colons)
+for b in T["beats"]:
+    beat_text = b["text"]
+    beat_words = [w for w in WORDS if w["beat"] == b["id"]]
+    # Match punctuation from the beat text to the word list
+    tokens = re.findall(r"[A-Za-z0-9'-]+|[.,?!:;]", beat_text)
+    wi = 0
+    for tok in tokens:
+        if re.match(r"^[.,?!:;]+$", tok):
+            if wi > 0 and wi - 1 < len(beat_words):
+                beat_words[wi - 1]["punct"] = tok
+        else:
+            wi += 1
 
 
 def norm(s):
@@ -24,6 +63,7 @@ def norm(s):
 class Ctx:
     def __init__(self):
         self.beats = BEATS
+        self.words = WORDS
         self.sfx = {}
 
     def _find(self, beat, word, occ):
@@ -45,26 +85,23 @@ class Ctx:
 ctx = Ctx()
 
 
-def gap_after(t):
-    for a, b in SIL_R:
-        if a >= t + 0.02:
-            return a
-    return t
+# ---------- sound moments ----------
+def safe_word(beat, word, fallback=None):
+    try:
+        return ctx.word(beat, word)
+    except KeyError:
+        return fallback
 
 
-# ---------- sound moments (each sits in a gap or one frame after a word) ----------
 ctx.sfx = {
     "sting1": 0.0,
-    "impact": round(gap_after(ctx.word("B02", "Dekho")) + 0.02, 3),
-    "toggle": round(gap_after(ctx.word("B06", "karo", 1)) + 0.02, 3),
-    "chime1": round(gap_after(ctx.word("B08", "connected")) + 0.02, 3),
-    "menu_click": round(ctx.word_end("B10", "click") + F, 3),
-    "chime2": round(gap_after(ctx.word("B10", "connected")) + 0.02, 3),
-    "hit": round(gap_after(ctx.word("B12", "taiyaar")) + 0.02, 3),
-    "sting2": round(gap_after(ctx.word("B16", "jayenge")) + 0.02, 3),
+    "impact": round((safe_word("B02", "Dekho") or 5.5) + 0.15, 3),
+    "toggle": round((safe_word("B06", "on") or 36.0) + 0.1, 3),
+    "chime1": round((safe_word("B08", "connected") or 46.0) + 0.1, 3),
+    "hit": round((safe_word("B10", "aa") or 59.0) + 0.1, 3),
+    "sting2": round((safe_word("B12", "jayenge") or 87.0) + 0.1, 3),
 }
 ctx.sfx["riser"] = round(ctx.sfx["impact"] - 1.1, 3)
-ctx.sfx["whoosh"] = round(ctx.sfx["chime1"] + 0.2, 3)
 
 # ---------- cuts: on the voice, J-cut for steps, snapped to the music beat grid ----------
 bj = json.load(open(ROOT + "/build/beats.json"))
@@ -90,47 +127,43 @@ for bid in ORDER:
     s = BEATS[bid]["start"]
     if bid == "B01":
         cuts[bid] = 0.0
-    elif bid == "B09":
-        cuts[bid] = round(ctx.sfx["whoosh"], 3)  # the zoom portal is the transition, in the gap
     elif bid in STEPS:
         cuts[bid] = snap(s + 8 * F, s + 6 * F, s + 10 * F)
     else:
         cuts[bid] = snap(s - 2 * F, s - 6 * F, s + 2 * F)
-    cuts[bid] = round(round(cuts[bid] * FPS) / FPS, 4)  # frame aligned
+    cuts[bid] = round(round(cuts[bid] * FPS) / FPS, 4)
 ends = {}
 for i, bid in enumerate(ORDER):
     ends[bid] = cuts[ORDER[i + 1]] if i + 1 < len(ORDER) else TOTAL
 
 # ---------- scenes ----------
 os.makedirs(REEL + "/compositions", exist_ok=True)
-builders = [S.s01, S.s02, S.s03, S.s04, S.s05, S.s06, S.s07, S.s08, S.s09, S.s10, S.s11, S.s12, S.s13, S.s14, S.s15, S.s16]
+builders = [S.s01, S.s02, S.s03, S.s04, S.s05, S.s06, S.s07, S.s08, S.s09, S.s10, S.s11, S.s12]
 scene_ids = []
 for i, bid in enumerate(ORDER):
     sid = f"s{i + 1:02d}"
     c = S.Sc(sid, cuts[bid], round(ends[bid] - cuts[bid], 4), ctx)
-    if bid == "B16":
-        S.s16(c, TOTAL)
+    if bid == "B12":
+        S.s12(c, TOTAL)
     else:
         builders[i](c)
     open(f"{REEL}/compositions/{sid}.html", "w").write(c.html())
     scene_ids.append((sid, bid, cuts[bid], round(ends[bid] - cuts[bid], 4)))
 
-# ---------- mouth cues: Rhubarb, silenced in pauses, merged ----------
-mc = json.load(open(ROOT + "/build/mouth_cues.json"))["mouthCues"]
+# ---------- mouth cues: Rhubarb, merged ----------
+mc = json.load(open(ROOT + "/voice/lipsync.json"))
+if isinstance(mc, dict) and "mouthCues" in mc:
+    mc = mc["mouthCues"]
 cues = []
 for q in mc:
-    a, b, v = q["start"] + LEAD, q["end"] + LEAD, q["value"]
-    mid = (a + b) / 2
-    if any(sa + 0.03 <= mid <= sb - 0.03 for sa, sb in SIL_R):
-        v = "X"
+    a, b, v = q["start"], q["end"], q["value"]
     if cues and cues[-1][2] == v:
         cues[-1][1] = b
         continue
-    if cues and (b - a) < F * 0.9:  # shorter than a frame: fold into the previous shape
+    if cues and (b - a) < F * 0.9:
         cues[-1][1] = b
         continue
     cues.append([a, b, v])
-# end of the voice and the silences: mouth at rest
 cues = [c_ for c_ in cues if c_[0] < TOTAL]
 
 # ---------- host avatar ----------
@@ -189,7 +222,7 @@ def arm_html(side, x):
             f'{hand_html(side)}</div></div>')
 
 
-POSES = {  # shoulder L, elbow L, hand L, shoulder R, elbow R, hand R
+POSES = {
     "rest": (12, -8, "open", -12, 8, "open"),
     "wave": (12, -8, "open", -145, -25, "open"),
     "pointUp": (12, -8, "open", -158, -12, "point"),
@@ -210,23 +243,29 @@ def W_(b, w, o=1):
     return ctx.word(b, w, o)
 
 
-acts = [  # (time, pose)
-    (0.0, "rest"), (0.45, "wave"), (W_("B01", "DaVinci") - 0.2, "pointUp"), (W_("B01", "edit") + 0.3, "rest"),
+acts = [
+    (0.0, "rest"), (0.45, "wave"),
+    (W_("B01", "bolkar") - 0.2, "fist"), (W_("B01", "hota") + 0.3, "rest"),
     (W_("B02", "ek") - 0.1, "handsUp"), (W_("B02", "sab"), "rest"),
-    (W_("B03", "atakte") - 0.1, "shrug"), (W_("B03", "Edits") + 0.4, "rest"), (W_("B03", "band") - 0.15, "pointUp"),
-    (W_("B04", "Pehle") - 0.1, "one"), (BEATS["B04"]["end"] + 0.1, "rest"),
-    (W_("B05", "Instagram") - 0.2, "pointUp"), (W_("B05", "sign") + 0.6, "rest"),
-    (W_("B06", "Enable") - 0.2, "pointUp"), (W_("B06", "Wahin"), "rest"), (W_("B06", "Copy") - 0.15, "pointUp"),
-    (W_("B07", "Copy") - 0.15, "one"), (W_("B07", "Terminal") - 0.15, "two"), (W_("B07", "poora") - 0.15, "three"), (BEATS["B07"]["end"], "rest"),
+    (W_("B03", "atak") - 0.1, "shrug"), (W_("B03", "hain") + 0.3, "rest"),
+    (W_("B04", "Download") - 0.1, "one"), (W_("B04", "Switch") - 0.1, "two"),
+    (W_("B04", "Copy-paste") - 0.1, "three"),
+    (BEATS["B04"]["end"] + 0.1, "rest"),
+    (W_("B05", "download") - 0.2, "pointUp"), (W_("B05", "sign") + 0.6, "rest"),
+    (W_("B06", "on") - 0.2, "pointUp"), (W_("B06", "Copy") - 0.15, "pointUp"),
+    (BEATS["B06"]["end"], "rest"),
+    (W_("B07", "Terminal") - 0.15, "pointUp"), (W_("B07", "poora") - 0.15, "pointUp"),
+    (BEATS["B07"]["end"], "rest"),
     (W_("B08", "connected") - 0.1, "fist"), (BEATS["B08"]["end"] + 0.3, "rest"),
-    (W_("B09", "Resolve") - 0.1, "pointUp"), (W_("B09", "commands") - 0.15, "pointUp"), (W_("B09", "restart"), "rest"),
-    (W_("B10", "Workspace") - 0.2, "pointUp"), (W_("B10", "connected") - 0.1, "thumbs"), (BEATS["B10"]["end"] + 0.1, "rest"),
-    (W_("B11", "dono") - 0.1, "crossed"), (BEATS["B11"]["end"], "rest"),
-    (W_("B12", "taiyaar") - 0.15, "thumbs"), (BEATS["B12"]["end"], "rest"),
-    (W_("B13", "Ek") - 0.15, "one"), (BEATS["B13"]["end"], "rest"),
-    (W_("B14", "Do") - 0.15, "two"), (BEATS["B14"]["end"], "rest"),
-    (W_("B15", "Teen") - 0.15, "three"), (W_("B15", "popup") - 0.15, "pointUp"), (BEATS["B15"]["end"], "rest"),
-    (W_("B16", "Poora"), "wave"), (W_("B16", "Comment") - 0.15, "pointDown"), (TOTAL - 0.75, "rest"),
+    (W_("B09", "maza") - 0.1, "handsUp"), (BEATS["B09"]["end"], "rest"),
+    (W_("B10", "tweak") - 0.15, "thumbs"), (BEATS["B10"]["end"] + 0.1, "rest"),
+    (W_("B11", "Ek") - 0.15, "one"),
+    (safe_word("B11", "Do") or BEATS["B11"]["start"] + 7, "two"),
+    (safe_word("B11", "Teen", 2) or BEATS["B11"]["start"] + 12, "three"),
+    (BEATS["B11"]["end"], "rest"),
+    (W_("B12", "EDIT") - 0.15, "pointDown"),
+    (safe_word("B12", "Claude", 2) or W_("B12", "banayi") - 0.3, "wave"),
+    (TOTAL - 0.75, "rest"),
 ]
 hj = ["const F=1/30; const tl=gsap.timeline({paused:true});",
       'tl.set("#h-L-up,#h-R-up",{transformOrigin:"14px 8px"},0); tl.set("#h-L-fore,#h-R-fore",{transformOrigin:"12px 6px"},0);']
@@ -235,7 +274,7 @@ first = True
 for t, pose in acts:
     sL, eL, hL, sR, eR, hR = POSES[pose]
     d = 0 if first else 0.4
-    ease = "steps(6)"  # body on twos
+    ease = "steps(6)"
     if first:
         hj.append(f'tl.set("#h-L-up",{{rotation:{sL}}},0); tl.set("#h-L-fore",{{rotation:{eL}}},0); tl.set("#h-R-up",{{rotation:{sR}}},0); tl.set("#h-R-fore",{{rotation:{eR}}},0);')
     else:
@@ -253,17 +292,11 @@ for t, pose in acts:
     if pose == "shrug":
         hj.append(f'tl.fromTo("#h-head",{{rotation:0}},{{rotation:-6,duration:0.2,yoyo:true,repeat:1,immediateRender:false}},{t:.3f});')
     first = False
-# nods during B11
-for tn in (ctx.word("B11", "render", 1), ctx.word("B11", "music")):
-    hj.append(f'tl.fromTo("#h-head",{{rotation:0,y:0}},{{rotation:5,y:4,duration:0.14,yoyo:true,repeat:1,immediateRender:false}},{tn:.3f});')
-# steps back in B11 (scale 0.93, stays over 380 px tall)
-hj.append(f'tl.to("#h-wrap",{{scale:0.93,x:-16,duration:0.4,ease:"power2.inOut"}},{BEATS["B11"]["start"]:.3f});')
-hj.append(f'tl.to("#h-wrap",{{scale:1,x:0,duration:0.4,ease:"power2.inOut"}},{cuts["B12"]:.3f});')
-# head bob on saffron words
+# head bob on highlighted words
 for w in WORDS:
     if w["hl"] and w["t0"] > 0.5:
         hj.append(f'tl.fromTo("#h-head",{{y:0}},{{y:-5,duration:0.09,yoyo:true,repeat:1,ease:"power1.out",immediateRender:false}},{w["t0"]:.3f});')
-# seeded blinks every 3 to 5 s, none near the loop frames
+# seeded blinks every 3 to 5 s
 rnd = random.Random(42)
 t = 1.6
 while t < TOTAL - 1.0:
@@ -277,8 +310,8 @@ for a, b, v in cues:
         prev = v
 if prev != "X":
     hj.append(f'tl.set("#h-m{prev}",{{opacity:0}},{TOTAL - 0.9:.3f}); tl.set("#h-mX",{{opacity:1}},{TOTAL - 0.9:.3f});')
-# version 3: the host appears only in the hook, proof, roadmap, together, payoff and CTA beats
-VIS = {"B01", "B02", "B04", "B11", "B12", "B16"}
+# host visibility: show only in Hook, Proof, Roadmap, Fixes, CTA
+VIS = {"B01", "B02", "B04", "B11", "B12"}
 hj.append('tl.set("#h-wrap",{opacity:0},0);')
 hj.append('tl.fromTo("#h-wrap",{opacity:0,y:70},{opacity:1,y:0,duration:0.32,ease:"back.out(1.6)",immediateRender:false},2.8);')
 shown = True
@@ -291,7 +324,6 @@ for bid in ORDER[1:]:
         hj.append(f'tl.to("#h-wrap",{{opacity:0,y:50,duration:0.2,ease:"power2.in"}},{t - 0.05:.3f});')
     shown = v
 hj.append(f'tl.to("#h-wrap",{{opacity:0,y:50,duration:0.2,ease:"power2.in"}},{TOTAL - 0.62:.3f});')
-# the loop: back to the exact frame 0 pose
 hj.append(f'tl.set("#h-head",{{x:0,y:0,rotation:0}},{TOTAL - 0.62:.3f}); tl.set("#h-eyes",{{scaleY:1}},{TOTAL - 0.62:.3f}); tl.set("#h-wrap",{{x:0,scale:1}},{TOTAL - 0.62:.3f});')
 hj.append(f'tl.set({{}},{{}},{TOTAL - 0.01:.3f});')
 hj.append('window.__timelines["host"] = tl;')
@@ -304,9 +336,9 @@ host_html = S.fix_sets(host_html)
 open(REEL + "/compositions/host.html", "w").write(host_html)
 
 # ---------- captions ----------
-KEEP = [("apple", "silicon"), ("enable", "automation", "server"), ("claude", "mcp", "bridge"), ("claude", "code"), ("claude", "desktop"),
-        ("davinci", "connected"), ("sign", "in"), ("vertical", "reel"), ("instagram", "edits"), ("davinci", "resolve"), ("teen", "fix"),
-        ("is", "not", "running"), ("ek", "prompt"), ("teen", "commands"), ("dono", "ek", "saath"), ("claude", "ne", "banayi")]
+KEEP = [("apple", "silicon"), ("enable", "automation", "server"), ("claude", "code"),
+        ("claude", "desktop"), ("sign", "in"), ("instagram", "edits"), ("teen", "fix"),
+        ("ek", "prompt"), ("claude", "ne", "banayi"), ("apne", "aap")]
 STEPNUM = {"1", "2", "3", "4"}
 chunks = []
 i = 0
@@ -315,10 +347,6 @@ while i < len(ws):
     w = ws[i]
     if w["beat"] == "B01":
         chunks.append([i]); i += 1; continue
-    # step numeral chunk: "Edits 1"
-    if i + 1 < len(ws) and ws[i + 1]["text"] in STEPNUM and ws[i + 1]["beat"] == w["beat"]:
-        chunks.append([i, i + 1]); i += 2; continue
-    # keep-together phrases
     matched = None
     for ph in KEEP:
         n = len(ph)
@@ -329,12 +357,11 @@ while i < len(ws):
         ch = list(range(i, i + matched)); i += matched
     else:
         ch = [i]; i += 1
-    # grow to 2 or 3 words unless a punctuation break or a beat change
     while len(ch) < 3 and i < len(ws) and ws[i]["beat"] == w["beat"] and not ws[ch[-1]]["punct"]:
         nxt = ws[i]
         if nxt["text"] in STEPNUM:
             break
-        is_phrase = any(tuple(norm(x["text"]) for x in ws[i:i + len(ph)]) == ph for ph in KEEP)
+        is_phrase = any(tuple(norm(x["text"]) for x in ws[i:i + len(ph_)]) == ph_ for ph_ in KEEP if i + len(ph_) <= len(ws))
         if is_phrase:
             break
         if len(ch) == 2 and ws[ch[-1]]["t1"] - ws[ch[0]]["t0"] > 0.75:
@@ -368,8 +395,6 @@ for k, ch, t0, t1 in cap_items:
         w = ws[j]
         if w["hl"]:
             cj.append(f'tl.set("#cw{j}",{{color:"#FF9F1C"}},{w["t0"] - F:.3f}); tl.set("#cw{j}",{{color:"#ffffff"}},{max(w["t1"], w["t0"] + 0.25):.3f});')
-# the loop: the first chunk returns, inactive, for the last frames
-k0 = cap_items[0]
 cap_html.append(f'<div class="cap clip" id="ccL" data-start="{TOTAL - 0.62:.3f}" data-duration="0.62" data-track-index="0"><div class="ci">{esc(ws[0]["text"])}</div></div>')
 cj.append(f'tl.set({{}},{{}},{TOTAL - 0.01:.3f});')
 cj.append('window.__timelines["captions"] = tl;')
@@ -378,7 +403,7 @@ cap_css = ("#root{position:absolute;inset:0;overflow:hidden}"
            ".ci{display:inline-block;font:800 88px/1.08 Poppins, sans-serif;color:#fff;letter-spacing:-.5px;"
            "-webkit-text-stroke:12px #0E1422;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.45);transform-origin:50% 100%}")
 open(REEL + "/compositions/captions.html", "w").write(
-    f"<template>\n<style>{cap_css}</style>\n<div id=\"root\" data-composition-id=\"captions\" data-width=\"1080\" data-height=\"1920\">\n"
+    f"<template>\n<style>{cap_css}</style>\n<div id=\"root\" data-composition-id=\"captions\" data-width=\"1080\" data-height=\"1920\" data-layout-allow-overlap>\n"
     + "\n".join(cap_html) + "\n</div>\n<script>\n(function(){\n" + "\n".join(cj) + "\n})();\n</script>\n</template>\n")
 
 # ---------- index ----------
@@ -414,7 +439,6 @@ index = f"""<!doctype html>
     </div>
     <script>
       const tl = gsap.timeline({{ paused: true }});
-      // slow camera drift on the grid, returning to the start for the loop
       tl.fromTo("#bg", {{ x: 0, y: 0 }}, {{ x: -40, y: -30, duration: {TOTAL / 2:.3f}, ease: "sine.inOut" }}, 0);
       tl.to("#bg", {{ x: 0, y: 0, duration: {TOTAL / 2:.3f}, ease: "sine.inOut" }}, {TOTAL / 2:.3f});
       window.__timelines["main"] = tl;
@@ -425,16 +449,9 @@ index = f"""<!doctype html>
 open(REEL + "/index.html", "w").write(index)
 
 # ---------- docs and timing record ----------
-json.dump({"cuts": cuts, "sfx": ctx.sfx, "scenes": scene_ids, "captions": [(k, [ws[j]["text"] for j in ch], t0, t1) for k, ch, t0, t1 in cap_items],
+json.dump({"cuts": cuts, "sfx": ctx.sfx, "scenes": scene_ids,
+           "captions": [(k, [ws[j]["text"] for j in ch], t0, t1) for k, ch, t0, t1 in cap_items],
            "mouth_cues": len(cues), "grid_tempo": bj["tempo"]}, open(ROOT + "/build/plan.json", "w"), indent=1)
-os.makedirs(ROOT + "/docs", exist_ok=True)
-md = ["# Beat table", "", "Measured from `voice/voiceover.wav` (sherpa-onnx Parakeet word timestamps, English anchors, silence gaps). Reel time includes the 0.35 s lead in.", "",
-      "| Beat | Role | Voice start | Voice end | Reel start | Reel end | Picture cut | Length |", "|---|---|---|---|---|---|---|---|"]
-for b in T["beats"]:
-    md.append(f'| {b["id"]} | {b["role"]} | {b["vs"]:.2f} | {b["ve"]:.2f} | {b["start"]:.2f} | {b["end"]:.2f} | {cuts[b["id"]]:.2f} | {b["end"] - b["start"]:.2f} |')
-md += ["", f"Total reel length: {TOTAL:.2f} s (voice {T['voice_duration']:.2f} s + 0.35 s lead in + 0.6 s tail).", "",
-       "## Sound moments (reel time)", ""] + [f"- {k}: {v:.2f} s" for k, v in sorted(ctx.sfx.items(), key=lambda x: x[1])]
-open(ROOT + "/docs/beats.md", "w").write("\n".join(md) + "\n")
 print("ok total", TOTAL, "chunks", len(chunks), "cues", len(cues))
 print(json.dumps(cuts))
 print(json.dumps(ctx.sfx))

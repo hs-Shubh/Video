@@ -88,7 +88,7 @@
 </div>
 <script>
 (function(){
-const S0 = 6.2667;
+const S0 = 5.3333;
 
 const F = 1/30;
 const L = t => Math.max(0, +(t - S0).toFixed(4));
@@ -120,45 +120,47 @@ function tick(sel, t){ tl.fromTo(sel,{opacity:0,scale:0.4},{opacity:1,scale:1,du
 function counter(sel, t0, t1, suffix){ const o={v:0}; const el=document.querySelector(sel);
   tl.fromTo(o,{v:0},{v:100,duration:t1-t0,ease:"power1.inOut",onUpdate:()=>{ el.textContent=Math.round(o.v)+(suffix||""); }},L(t0)); }
 
-camCut("s02-zoom",8.917,250,170,1.65);
+camCut("s02-zoom",7.983,250,170,1.65);
+camCut("s02-zoom",9.983,680,330,1.2);
+camCut("s02-zoom",11.983,466,300,1.55);
 gsap.set("#s02-zoom",Object.assign({transformOrigin:"0 0"},camState(SW/2,SH/2,WIDE)));
-tl.fromTo("#s02-push",{scale:1},{scale:1.03,duration:5.283,ease:"none",transformOrigin:"50% 50%"},0);
+tl.fromTo("#s02-push",{scale:1},{scale:1.03,duration:7.450,ease:"none",transformOrigin:"50% 50%"},0);
 gsap.set("#s02-cur",{x:520,y:300,opacity:1});
-tl.fromTo("#s02e-clip0",{opacity:0,y:-26},{opacity:1,y:0,duration:0.22,ease:"power3.out"},L(6.62));
-tl.fromTo("#s02e-clip1",{opacity:0,y:-20},{opacity:1,y:0,duration:0.16,ease:"power3.out"},L(7.196));
-tl.fromTo("#s02e-clip2",{opacity:0,y:-20},{opacity:1,y:0,duration:0.16,ease:"power3.out"},L(7.352));
-tl.fromTo("#s02e-clip3",{opacity:0,y:-20},{opacity:1,y:0,duration:0.16,ease:"power3.out"},L(7.508));
-tl.fromTo("#s02e-clip4",{opacity:0,y:-20},{opacity:1,y:0,duration:0.16,ease:"power3.out"},L(7.664));
-tl.fromTo("#s02e-clip5",{opacity:0,y:-20},{opacity:1,y:0,duration:0.16,ease:"power3.out"},L(7.820));
-tl.fromTo("#s02e-vo",{opacity:0,scaleX:0},{opacity:1,scaleX:1,transformOrigin:"0 50%",duration:0.60,ease:"power2.out"},L(8.060));
-tl.fromTo("#s02e-sub0",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(8.540));
-tl.fromTo("#s02e-sub1",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(8.624));
-tl.fromTo("#s02e-sub2",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(8.708));
-tl.fromTo("#s02e-sub3",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(8.792));
-tl.fromTo("#s02e-sub4",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(8.876));
-tl.fromTo("#s02e-sub5",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(8.960));
-tl.fromTo("#s02e-sub6",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(9.044));
-tl.fromTo("#s02e-sub7",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(9.128));
-tl.fromTo("#s02e-mus",{opacity:0,scaleX:0},{opacity:1,scaleX:1,transformOrigin:"0 50%",duration:0.60,ease:"power2.out"},L(9.500));
-tl.fromTo("#s02e-sfx0",{opacity:0,scale:.3},{opacity:1,scale:1,duration:0.12},L(10.100));
-tl.fromTo("#s02e-sfx1",{opacity:0,scale:.3},{opacity:1,scale:1,duration:0.12},L(10.196));
-tl.fromTo("#s02e-sfx2",{opacity:0,scale:.3},{opacity:1,scale:1,duration:0.12},L(10.292));
-tl.fromTo("#s02e-sfx3",{opacity:0,scale:.3},{opacity:1,scale:1,duration:0.12},L(10.388));
-tl.set("#s02e-previmg",{opacity:1},L(6.62));
-tl.set("#s02e-prevsub",{opacity:1},L(8.540));
-cursorTo("s02-cur",6.267,174,386,0.45);
-zoomTo("s02-zoom",6.320,164,356,2.0,0.4);
-clickAt("s02-rip",6.620,164,356);
-zoomOut("s02-zoom",8.270,0.4);
-tl.fromTo("#s02e-ph",{x:0},{x:520,duration:1.1,ease:"power3.in"},L(8.820));
-tl.to("#s02e-ph",{x:600,duration:1.2,ease:"none"},L(9.920));
+tl.fromTo("#s02e-clip0",{opacity:0,y:-26},{opacity:1,y:0,duration:0.22,ease:"power3.out"},L(5.733300000000001));
+tl.fromTo("#s02e-clip1",{opacity:0,y:-20},{opacity:1,y:0,duration:0.16,ease:"power3.out"},L(6.309));
+tl.fromTo("#s02e-clip2",{opacity:0,y:-20},{opacity:1,y:0,duration:0.16,ease:"power3.out"},L(6.465));
+tl.fromTo("#s02e-clip3",{opacity:0,y:-20},{opacity:1,y:0,duration:0.16,ease:"power3.out"},L(6.621));
+tl.fromTo("#s02e-clip4",{opacity:0,y:-20},{opacity:1,y:0,duration:0.16,ease:"power3.out"},L(6.777));
+tl.fromTo("#s02e-clip5",{opacity:0,y:-20},{opacity:1,y:0,duration:0.16,ease:"power3.out"},L(6.933));
+tl.fromTo("#s02e-vo",{opacity:0,scaleX:0},{opacity:1,scaleX:1,transformOrigin:"0 50%",duration:0.60,ease:"power2.out"},L(7.173));
+tl.fromTo("#s02e-sub0",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(7.653));
+tl.fromTo("#s02e-sub1",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(7.737));
+tl.fromTo("#s02e-sub2",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(7.821));
+tl.fromTo("#s02e-sub3",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(7.905));
+tl.fromTo("#s02e-sub4",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(7.989));
+tl.fromTo("#s02e-sub5",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(8.073));
+tl.fromTo("#s02e-sub6",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(8.157));
+tl.fromTo("#s02e-sub7",{opacity:0,y:8},{opacity:1,y:0,duration:0.12},L(8.241));
+tl.fromTo("#s02e-mus",{opacity:0,scaleX:0},{opacity:1,scaleX:1,transformOrigin:"0 50%",duration:0.60,ease:"power2.out"},L(8.613));
+tl.fromTo("#s02e-sfx0",{opacity:0,scale:.3},{opacity:1,scale:1,duration:0.12},L(9.213));
+tl.fromTo("#s02e-sfx1",{opacity:0,scale:.3},{opacity:1,scale:1,duration:0.12},L(9.309));
+tl.fromTo("#s02e-sfx2",{opacity:0,scale:.3},{opacity:1,scale:1,duration:0.12},L(9.405));
+tl.fromTo("#s02e-sfx3",{opacity:0,scale:.3},{opacity:1,scale:1,duration:0.12},L(9.501));
+tl.set("#s02e-previmg",{opacity:1},L(5.733300000000001));
+tl.set("#s02e-prevsub",{opacity:1},L(7.653));
+cursorTo("s02-cur",5.333,174,386,0.45);
+zoomTo("s02-zoom",5.433,164,356,2.0,0.4);
+clickAt("s02-rip",5.733,164,356);
+zoomOut("s02-zoom",7.383,0.4);
+tl.fromTo("#s02e-ph",{x:0},{x:520,duration:1.1,ease:"power3.in"},L(7.933));
+tl.to("#s02e-ph",{x:600,duration:1.2,ease:"none"},L(9.033));
 gsap.set("#s02-c1",{opacity:0});
-enter("#s02-c1",6.815);
+enter("#s02-c1",6.450);
 gsap.set("#s02-card",{opacity:0});
-enter("#s02-card",7.935);
-enter("#s02-r0",7.935,14);
-enter("#s02-r1",8.495,14);
-enter("#s02-r2",9.375,14);
+enter("#s02-card",8.629);
+enter("#s02-r0",8.629,14);
+enter("#s02-r1",8.883,14);
+enter("#s02-r2",9.348,14);
 window.__timelines["s02"] = tl;
 })();
 </script>
