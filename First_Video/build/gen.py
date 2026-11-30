@@ -206,15 +206,25 @@ def build_scene(bid, s0, dur):
         sc.clip(PH + "IMG_5909.mp4", *P169, frame="full", push="out")
         sc.pill("tweak + post", 340, 250, t=(wt("B10", "tweak") or bs + 0.6), kind="acc", icon="spark", out=be - 0.2)
 
-    elif bid == "B11":  # Fixes: three in one go
+    elif bid == "B11":  # Fixes: footage stays, a synced console writes each error -> fix
         seg = dur / 3.0
         sc.backdrop("IMG_5911")
         sc.clip(PH + "IMG_5910.mp4", *P169, frame="full", start=0.0, length=round(seg, 3), push="in")
         sc.clip(PH + "IMG_5911.mp4", *P169, frame="full", start=round(seg, 3), length=round(seg, 3), push="out")
         sc.clip(PH + "IMG_5909.mp4", *P169, frame="full", start=round(2 * seg, 3), push="in")
-        sc.kicker("Fix 1", num="1", t=s0 + 0.3, out=s0 + seg - 0.2)
-        sc.kicker("Fix 2", num="2", t=s0 + seg + 0.15, out=s0 + 2 * seg - 0.2)
-        sc.kicker("Fix 3", num="3", t=s0 + 2 * seg + 0.15, out=be - 0.3)
+        # error -> fix window, written in time with the voiceover
+        t_tools = wt("B11", "Tools") or bs + 2.1
+        t_restart = wt("B11", "restart") or bs + 3.6
+        t_cmd = wt("B11", "Command") or bs + 4.8
+        t_term = wt("B11", "Terminal", 1) or bs + 6.0
+        t_edits = wt("B11", "Edits") or bs + 7.3
+        t_proj = wt("B11", "Project") or bs + 8.6
+        sc.fix_console(
+            "Agar atak jaye",
+            [("Tools nahi dikhe?", "Claude restart karo", t_tools, t_restart),
+             ("Command chat mein chali gayi?", "Terminal mein chalao", t_cmd, t_term),
+             ("Edits home screen pe hai?", "Ek project kholo", t_edits, t_proj)],
+            t_head=(wt("B11", "fix") or bs + 1.0), y=250)
 
     elif bid == "B12":  # CTA: comment Edit
         sc.backdrop("ScreenRec_175211")

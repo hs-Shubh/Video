@@ -49,6 +49,28 @@
 .cardlab{position:absolute;left:60px;width:960px;text-align:center;font:600 34px/1.25 Poppins,sans-serif;color:#eaf0fb;
   text-shadow:0 4px 16px rgba(0,0,0,.7)}
 .ring{position:absolute;border:4px solid #FF9F1C;border-radius:22px;box-shadow:0 0 0 6px rgba(255,159,28,.18)}
+/* fix console window */
+.fxwin{position:absolute;left:70px;width:940px;border-radius:30px;overflow:hidden;
+  background:rgba(10,13,22,.80);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:2px solid transparent;background-clip:padding-box;
+  box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 2px rgba(255,255,255,.06),0 8px 30px rgba(242,72,158,.18)}
+.fxwin .bar{display:flex;align-items:center;gap:14px;height:72px;padding:0 26px;
+  background:linear-gradient(90deg,rgba(255,138,61,.22),rgba(242,72,158,.22));
+  border-bottom:1px solid rgba(255,255,255,.12)}
+.fxwin .bar .dot{width:15px;height:15px;border-radius:8px}
+.fxwin .bar .warn{width:40px;height:40px;display:flex;align-items:center;justify-content:center}
+.fxwin .bar .ttl{font:700 38px/1 Poppins,sans-serif;color:#fff;letter-spacing:-.3px}
+.fxbody{padding:14px 26px 24px}
+.fxrow{display:flex;align-items:flex-start;gap:20px;padding:16px 4px;border-bottom:1px solid rgba(255,255,255,.08)}
+.fxrow:last-child{border-bottom:none}
+.fxnum{flex:none;width:52px;height:52px;border-radius:26px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#FF8A3D,#F2489E);color:#fff;font:800 30px/1 Poppins,sans-serif;
+  box-shadow:0 6px 16px rgba(242,72,158,.4)}
+.fxtext{flex:1}
+.fxproblem{font:600 40px/1.15 Poppins,sans-serif;color:#eef2fb}
+.fxfix{display:flex;align-items:center;gap:10px;margin-top:6px;font:800 44px/1.12 Poppins,sans-serif;
+  background:linear-gradient(90deg,#FF8A3D 0%,#FF5E7E 52%,#F2489E 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fxarrow{color:#FF8A3D;-webkit-text-fill-color:#FF8A3D}
 </style>
 <div id="root" data-composition-id="s11" data-width="1080" data-height="1920">
 <div class="vign"></div>
@@ -57,9 +79,7 @@
 <div class="abs" id="s11-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s11-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="3.189"><source src="assets/footage/phone/IMG_5910.mp4" type="video/mp4"></video></div>
 <div class="abs" id="s11-card4" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s11-v3" class="clip" muted playsinline preload="auto" data-start="3.189" data-duration="3.189"><source src="assets/footage/phone/IMG_5911.mp4" type="video/mp4"></video></div>
 <div class="abs" id="s11-card6" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s11-v5" class="clip" muted playsinline preload="auto" data-start="6.378" data-duration="3.189"><source src="assets/footage/phone/IMG_5909.mp4" type="video/mp4"></video></div>
-<div class="kick" id="s11-kick7"><span class="n">1</span><span>Fix 1</span></div>
-<div class="kick" id="s11-kick8"><span class="n">2</span><span>Fix 2</span></div>
-<div class="kick" id="s11-kick9"><span class="n">3</span><span>Fix 3</span></div>
+<div class="fxwin" id="s11-fxwin7" style="top:250px"><div class="bar"><span class="warn"><svg viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.3l9.3 16.1H2.7z"/><path d="M12 9.5v4.4"/><circle cx="12" cy="17" r=".6" fill="#FF8A3D"/></svg></span><span class="ttl">Agar atak jaye</span></div><div class="fxbody"><div class="fxrow" id="s11-fxwin7-r1"><div class="fxnum">1</div><div class="fxtext"><div class="fxproblem" id="s11-fxwin7-r1-p">Tools nahi dikhe?</div><div class="fxfix" id="s11-fxwin7-r1-f"><span class="fxarrow">&rarr;</span> <span>Claude restart karo</span></div></div></div><div class="fxrow" id="s11-fxwin7-r2"><div class="fxnum">2</div><div class="fxtext"><div class="fxproblem" id="s11-fxwin7-r2-p">Command chat mein chali gayi?</div><div class="fxfix" id="s11-fxwin7-r2-f"><span class="fxarrow">&rarr;</span> <span>Terminal mein chalao</span></div></div></div><div class="fxrow" id="s11-fxwin7-r3"><div class="fxnum">3</div><div class="fxtext"><div class="fxproblem" id="s11-fxwin7-r3-p">Edits home screen pe hai?</div><div class="fxfix" id="s11-fxwin7-r3-f"><span class="fxarrow">&rarr;</span> <span>Ek project kholo</span></div></div></div></div></div>
 </div>
 <script>
 (function(){
@@ -78,15 +98,23 @@ tl.fromTo("#s11-v3",{scale:1.06},{scale:1.0,duration:3.189,ease:"none",transform
 gsap.set("#s11-card6",{opacity:0});
 tl.fromTo("#s11-card6",{opacity:0,scale:1.0},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},6.378);
 tl.fromTo("#s11-v5",{scale:1.0},{scale:1.06,duration:3.189,ease:"none",transformOrigin:"50% 50%"},6.378);
-gsap.set("#s11-kick7",{opacity:0});
-tl.fromTo("#s11-kick7",{opacity:0,x:-40},{opacity:1,x:0,duration:0.34,ease:"back.out(1.5)"},0.300);
-tl.to("#s11-kick7",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},2.989);
-gsap.set("#s11-kick8",{opacity:0});
-tl.fromTo("#s11-kick8",{opacity:0,x:-40},{opacity:1,x:0,duration:0.34,ease:"back.out(1.5)"},3.339);
-tl.to("#s11-kick8",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},6.178);
-gsap.set("#s11-kick9",{opacity:0});
-tl.fromTo("#s11-kick9",{opacity:0,x:-40},{opacity:1,x:0,duration:0.34,ease:"back.out(1.5)"},6.528);
-tl.to("#s11-kick9",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},9.339);
+gsap.set("#s11-fxwin7",{opacity:0});
+tl.fromTo("#s11-fxwin7",{opacity:0,y:28,scale:0.96},{opacity:1,y:0,scale:1,duration:0.4,ease:"back.out(1.4)"},1.620);
+gsap.set("#s11-fxwin7-r1",{opacity:0.18});
+gsap.set("#s11-fxwin7-r1-p",{opacity:0}); gsap.set("#s11-fxwin7-r1-f",{opacity:0});
+tl.to("#s11-fxwin7-r1",{opacity:1,duration:0.2},2.130);
+tl.fromTo("#s11-fxwin7-r1-p",{opacity:0,x:-12},{opacity:1,x:0,duration:0.26,ease:"power2.out"},2.180);
+tl.fromTo("#s11-fxwin7-r1-f",{opacity:0,x:-12},{opacity:1,x:0,duration:0.3,ease:"power2.out"},3.700);
+gsap.set("#s11-fxwin7-r2",{opacity:0.18});
+gsap.set("#s11-fxwin7-r2-p",{opacity:0}); gsap.set("#s11-fxwin7-r2-f",{opacity:0});
+tl.to("#s11-fxwin7-r2",{opacity:1,duration:0.2},4.810);
+tl.fromTo("#s11-fxwin7-r2-p",{opacity:0,x:-12},{opacity:1,x:0,duration:0.26,ease:"power2.out"},4.860);
+tl.fromTo("#s11-fxwin7-r2-f",{opacity:0,x:-12},{opacity:1,x:0,duration:0.3,ease:"power2.out"},6.140);
+gsap.set("#s11-fxwin7-r3",{opacity:0.18});
+gsap.set("#s11-fxwin7-r3-p",{opacity:0}); gsap.set("#s11-fxwin7-r3-f",{opacity:0});
+tl.to("#s11-fxwin7-r3",{opacity:1,duration:0.2},7.290);
+tl.fromTo("#s11-fxwin7-r3-p",{opacity:0,x:-12},{opacity:1,x:0,duration:0.26,ease:"power2.out"},7.340);
+tl.fromTo("#s11-fxwin7-r3-f",{opacity:0,x:-12},{opacity:1,x:0,duration:0.3,ease:"power2.out"},8.700);
 window.__timelines["s11"]=tl;
 })();
 </script>
