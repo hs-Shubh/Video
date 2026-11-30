@@ -143,6 +143,8 @@ A_SET = (1600, 1254)     # edits settings panel
 A_TERM = (2128, 1754)    # masked terminal
 A_TOOLS = (1600, 1026)   # claude tools terminal
 A_WEB = (1600, 858)      # edits.instagram.com page
+A_CTERM = (1600, 1022)   # claude code terminal driving edits (M01)
+A_BUILD = (1600, 1034)   # edits building the reel in real time (M16)
 
 
 def build_scene(bid, s0, dur):
@@ -184,9 +186,9 @@ def build_scene(bid, s0, dur):
         sc.kicker("Automation ON", num="2", t=s0 + 0.3, out=be - 0.2)
         sc.pill("copy", 760, 250, t=(wt("B06", "copy") or bs + 3.2), kind="acc", icon="spark", out=be - 0.15)
 
-    elif bid == "B07":  # Step 3: paste in terminal, enter
-        sc.backdrop("sr_terminal")
-        sc.clip(EDM + "sr_terminal.mp4", *A_TERM, frame="card", push="in", label="Paste in Terminal  ›  Enter")
+    elif bid == "B07":  # Step 3: paste in the Terminal, not the chat (real Claude Code terminal)
+        sc.backdrop("claude_terminal")
+        sc.clip(SCN + "claude_terminal.mp4", *A_CTERM, frame="card", push="in", label="In the Terminal, not the chat")
         sc.kicker("Paste + Enter", num="3", t=s0 + 0.3, out=be - 0.2)
 
     elif bid == "B08":  # Step 4: tools connected
@@ -195,9 +197,10 @@ def build_scene(bid, s0, dur):
         sc.kicker("Connected", num="4", t=s0 + 0.3, out=be - 0.2)
         sc.pill("tools connected", 300, 250, t=(wt("B08", "connected") or bs + 3.0), kind="ok", icon="check", out=be - 0.2)
 
-    elif bid == "B09":  # Prompt: just ask, Claude edits
-        sc.clip(PH + "IMG_5908.mp4", *P169, frame="full", push="in")
-        sc.kicker("one prompt. that's it.", t=s0 + 0.4, out=be - 0.3)
+    elif bid == "B09":  # Prompt: one line, Claude edits in Edits in real time
+        sc.backdrop("edits_building")
+        sc.clip(SCN + "edits_building.mp4", *A_BUILD, frame="card", push="in", label="Subtitles + music, automatic")
+        sc.kicker("one line. that's it.", t=s0 + 0.4, out=be - 0.3)
 
     elif bid == "B10":  # Result: tweak + post
         sc.clip(PH + "IMG_5909.mp4", *P169, frame="full", push="out")
