@@ -54,21 +54,21 @@
 <div class="vign"></div>
 <div class="bg" id="s02-bg" style="background-image:url(assets/img/posters/IMG_5907.jpg)"></div>
 <div class="scrim"></div>
-<div class="abs" id="s02-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s02-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="7.500"><source src="assets/footage/phone/IMG_5907.mp4" type="video/mp4"></video></div>
+<div class="abs" id="s02-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s02-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="5.433"><source src="assets/footage/phone/IMG_5907.mp4" type="video/mp4"></video></div>
 <div class="kick" id="s02-kick3"><span>ek prompt</span></div>
 </div>
 <script>
 (function(){
-const S0=5.3333;
+const S0=5.5333;
 const L=t=>Math.max(0,+(t-S0).toFixed(4));
 const tl=gsap.timeline({paused:true});
-tl.fromTo("#s02-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:7.500,ease:"sine.inOut"},0);
+tl.fromTo("#s02-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:5.433,ease:"sine.inOut"},0);
 gsap.set("#s02-card2",{opacity:0});
 tl.fromTo("#s02-card2",{opacity:0,scale:1.0},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},0.000);
-tl.fromTo("#s02-v1",{scale:1.06},{scale:1.0,duration:7.500,ease:"none",transformOrigin:"50% 50%"},0.000);
+tl.fromTo("#s02-v1",{scale:1.06},{scale:1.0,duration:5.433,ease:"none",transformOrigin:"50% 50%"},0.000);
 gsap.set("#s02-kick3",{opacity:0});
 tl.fromTo("#s02-kick3",{opacity:0,x:-40},{opacity:1,x:0,duration:0.34,ease:"back.out(1.5)"},0.400);
-tl.to("#s02-kick3",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},7.182);
+tl.to("#s02-kick3",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},5.110);
 window.__timelines["s02"]=tl;
 })();
 </script>

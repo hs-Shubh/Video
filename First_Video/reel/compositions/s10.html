@@ -52,20 +52,20 @@
 </style>
 <div id="root" data-composition-id="s10" data-width="1080" data-height="1920">
 <div class="vign"></div>
-<div class="abs" id="s10-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s10-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="4.633"><source src="assets/footage/phone/IMG_5909.mp4" type="video/mp4"></video></div>
+<div class="abs" id="s10-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s10-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="3.767"><source src="assets/footage/phone/IMG_5909.mp4" type="video/mp4"></video></div>
 <div class="spill acc" id="s10-pill3" style="left:340px;top:250px"><svg viewBox="0 0 24 24" fill="none" stroke="#0B0F18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.6 2.6M15.4 15.4L18 18M6 18l2.6-2.6M15.4 8.6L18 6"/></svg><span>tweak + post</span></div>
 </div>
 <script>
 (function(){
-const S0=57.8333;
+const S0=48.6333;
 const L=t=>Math.max(0,+(t-S0).toFixed(4));
 const tl=gsap.timeline({paused:true});
 gsap.set("#s10-card2",{opacity:0});
 tl.fromTo("#s10-card2",{opacity:0,scale:1.0},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},0.000);
-tl.fromTo("#s10-v1",{scale:1.06},{scale:1.0,duration:4.633,ease:"none",transformOrigin:"50% 50%"},0.000);
+tl.fromTo("#s10-v1",{scale:1.06},{scale:1.0,duration:3.767,ease:"none",transformOrigin:"50% 50%"},0.000);
 gsap.set("#s10-pill3",{opacity:0});
-tl.fromTo("#s10-pill3",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.4,ease:"back.out(2.6)"},2.721);
-tl.to("#s10-pill3",{opacity:0,scale:0.8,duration:0.2},4.320);
+tl.fromTo("#s10-pill3",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.4,ease:"back.out(2.6)"},2.347);
+tl.to("#s10-pill3",{opacity:0,scale:0.8,duration:0.2},3.622);
 window.__timelines["s10"]=tl;
 })();
 </script>

@@ -1,2263 +1,1161 @@
 {
-  "version": "v2_edits_only",
-  "voice_file": "voice/voice_v2_trimmed.wav",
-  "voice_duration": 89.756,
-  "total_duration": 90.706,
-  "sample_rate": 48000,
-  "beats": [
-    {
-      "id": "B01",
-      "name": "Hook",
-      "start": 0.1,
-      "end": 5.23,
-      "duration": 5.13,
-      "speed": 1.0,
-      "text": "Suno, maine Claude ko Instagram Edits se jod diya. Aur ab edit bolkar hota hai"
-    },
-    {
-      "id": "B02",
-      "name": "Proof",
-      "start": 5.41,
-      "end": 12.815,
-      "duration": 7.405,
-      "speed": 1.05,
-      "text": "Dekho. Bas ek prompt, aur clips, subtitles, music, sab timeline pe apne aap lag gaye"
-    },
-    {
-      "id": "B03",
-      "name": "Problem",
-      "start": 12.995,
-      "end": 21.327,
-      "duration": 8.333,
-      "speed": 1.15,
-      "text": "Par ek condition hai. Edits sirf Apple silicon Mac pe chalta hai. Matlab M1 ya usse naya. Aur connect karte time log atak jaate hain"
-    },
-    {
-      "id": "B04",
-      "name": "Roadmap",
-      "start": 21.507,
-      "end": 28.117,
-      "duration": 6.609,
-      "speed": 1.05,
-      "text": "Lekin sirf chaar step hain. Download. Switch ON. Copy-paste. Check. Bas"
-    },
-    {
-      "id": "B05",
-      "name": "Step 1",
-      "start": 28.297,
-      "end": 33.579,
-      "duration": 5.282,
-      "speed": 1.08,
-      "text": "Step ek. Instagram ki site se Mac ke liye Edits download karo, aur apne Instagram se sign in karo"
-    },
-    {
-      "id": "B06",
-      "name": "Step 2",
-      "start": 33.759,
-      "end": 38.402,
-      "duration": 4.643,
-      "speed": 1.05,
-      "text": "Step do. Settings kholo, Automation pe jao, aur Enable Automation Server on karo. Wahin Claude Code ke liye ek Copy button milega"
-    },
-    {
-      "id": "B07",
-      "name": "Step 3",
-      "start": 38.582,
-      "end": 41.972,
-      "duration": 3.39,
-      "speed": 1.0,
-      "text": "Step teen. Copy dabao. Ab Terminal kholo, paste karo, Enter. Dhyan se, yeh Terminal mein jaata hai, Claude ki chat mein nahi. Phir Claude Desktop ko poora band karo, aur dobara kholo"
-    },
-    {
-      "id": "B08",
-      "name": "Step 4",
-      "start": 42.152,
-      "end": 48.623,
-      "duration": 6.471,
-      "speed": 1.05,
-      "text": "Step chaar. Claude se poochho: Edits ke tools kya hain? Agar list aa gayi, toh connected! Ho gaya"
-    },
-    {
-      "id": "B09",
-      "name": "The prompt",
-      "start": 48.803,
-      "end": 57.738,
-      "duration": 8.935,
-      "speed": 1.15,
-      "text": "Ab asli maza. Bas ek line likho: Edits mein in clips se vertical video banao, subtitles ke saath, aur upbeat music ke saath"
-    },
-    {
-      "id": "B10",
-      "name": "The result",
-      "start": 57.918,
-      "end": 62.353,
-      "duration": 4.435,
-      "speed": 1.15,
-      "text": "Aur dekho. Timeline pe sab aa gaya. Haath se tweak karo, aur seedha post karo"
-    },
-    {
-      "id": "B11",
-      "name": "Three fixes",
-      "start": 62.533,
-      "end": 79.742,
-      "duration": 17.209,
-      "speed": 1.22,
-      "text": "Atak gaye? Koi baat nahi. Teen fix. Ek: Claude ko Edits ke tools nahi dikh rahe? Claude Desktop ko poora band karo, dobara kholo. Do: command Claude ki chat mein paste kar di? Terminal mein chalao. Teen: Edits abhi home screen pe hai? Ek project kholo, tab editing tools aate hain"
-    },
-    {
-      "id": "B12",
-      "name": "CTA",
-      "start": 79.922,
-      "end": 89.886,
-      "duration": 9.964,
-      "speed": 1.12,
-      "text": "Poora guide chahiye? Comment karo EDIT. Saare steps DM mein aa jayenge. Aur ek baat, yeh reel bhi Claude ne banayi hai"
-    }
-  ],
-  "words": [
-    {
-      "word": "Suno",
-      "start": 0.249,
-      "end": 0.473,
-      "beat": "B01",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "maine",
-      "start": 0.563,
-      "end": 0.652,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.2
-    },
-    {
-      "word": "Claude",
-      "start": 0.652,
-      "end": 0.742,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "ko",
-      "start": 0.742,
-      "end": 0.831,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Instagram",
-      "start": 0.831,
-      "end": 0.921,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Edits",
-      "start": 0.921,
-      "end": 0.931,
-      "beat": "B01",
-      "anchored": true,
-      "asr_sim": 0.4
-    },
-    {
-      "word": "se",
-      "start": 1.352,
-      "end": 1.783,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "jod",
-      "start": 1.879,
-      "end": 2.357,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "diya",
-      "start": 2.537,
-      "end": 3.075,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.2
-    },
-    {
-      "word": "Aur",
-      "start": 3.383,
-      "end": 3.999,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.333
-    },
-    {
-      "word": "ab",
-      "start": 4.512,
-      "end": 5.219,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.071
-    },
-    {
-      "word": "edit",
-      "start": 5.22,
-      "end": 5.219,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.111
-    },
-    {
-      "word": "bolkar",
-      "start": 5.22,
-      "end": 5.219,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.167
-    },
-    {
-      "word": "hota",
-      "start": 5.22,
-      "end": 5.219,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "hai",
-      "start": 5.22,
-      "end": 5.23,
-      "beat": "B01",
-      "anchored": false,
-      "asr_sim": 0.1
-    },
-    {
-      "word": "Dekho",
-      "start": 5.41,
-      "end": 5.955,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Bas",
-      "start": 5.955,
-      "end": 6.5,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "ek",
-      "start": 6.5,
-      "end": 7.044,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "prompt",
-      "start": 7.044,
-      "end": 7.589,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.2
-    },
-    {
-      "word": "aur",
-      "start": 7.589,
-      "end": 8.134,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.333
-    },
-    {
-      "word": "clips",
-      "start": 8.679,
-      "end": 8.848,
-      "beat": "B02",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "subtitles",
-      "start": 8.933,
-      "end": 9.313,
-      "beat": "B02",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "music",
-      "start": 9.398,
-      "end": 9.525,
-      "beat": "B02",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "sab",
-      "start": 9.8,
-      "end": 10.075,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "timeline",
-      "start": 10.075,
-      "end": 10.837,
-      "beat": "B02",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "pe",
-      "start": 11.167,
-      "end": 11.496,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "apne",
-      "start": 11.628,
-      "end": 12.024,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "aap",
-      "start": 12.32,
-      "end": 12.804,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "lag",
-      "start": 12.805,
-      "end": 12.804,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "gaye",
-      "start": 12.805,
-      "end": 12.815,
-      "beat": "B02",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "Par",
-      "start": 12.995,
-      "end": 13.275,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "ek",
-      "start": 13.275,
-      "end": 13.555,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "condition",
-      "start": 13.555,
-      "end": 13.835,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "hai",
-      "start": 13.835,
-      "end": 14.115,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Edits",
-      "start": 14.115,
-      "end": 14.395,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.357
-    },
-    {
-      "word": "sirf",
-      "start": 14.675,
-      "end": 14.837,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "Apple",
-      "start": 15.0,
-      "end": 15.108,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "silicon",
-      "start": 15.217,
-      "end": 15.379,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "Mac",
-      "start": 15.65,
-      "end": 15.705,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "pe",
-      "start": 15.759,
-      "end": 15.813,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "chalta",
-      "start": 15.813,
-      "end": 16.084,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 0.75
-    },
-    {
-      "word": "hai",
-      "start": 16.138,
-      "end": 16.192,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "Matlab",
-      "start": 16.436,
-      "end": 16.68,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.167
-    },
-    {
-      "word": "M1",
-      "start": 16.68,
-      "end": 16.69,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "ya",
-      "start": 17.233,
-      "end": 17.786,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "usse",
-      "start": 17.786,
-      "end": 18.338,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.2
-    },
-    {
-      "word": "naya",
-      "start": 18.338,
-      "end": 18.891,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.125
-    },
-    {
-      "word": "Aur",
-      "start": 18.891,
-      "end": 19.444,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.333
-    },
-    {
-      "word": "connect",
-      "start": 19.444,
-      "end": 19.498,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "karte",
-      "start": 19.607,
-      "end": 19.661,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 0.8
-    },
-    {
-      "word": "time",
-      "start": 19.823,
-      "end": 19.833,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "log",
-      "start": 20.094,
-      "end": 20.149,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 0.4
-    },
-    {
-      "word": "atak",
-      "start": 20.474,
-      "end": 20.799,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "jaate",
-      "start": 20.799,
-      "end": 21.124,
-      "beat": "B03",
-      "anchored": true,
-      "asr_sim": 0.6
-    },
-    {
-      "word": "hain",
-      "start": 21.226,
-      "end": 21.327,
-      "beat": "B03",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Lekin",
-      "start": 21.705,
-      "end": 21.826,
-      "beat": "B04",
-      "anchored": true,
-      "asr_sim": 0.429
-    },
-    {
-      "word": "sirf",
-      "start": 22.414,
-      "end": 23.001,
-      "beat": "B04",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "chaar",
-      "start": 23.001,
-      "end": 23.589,
-      "beat": "B04",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "step",
-      "start": 23.589,
-      "end": 23.954,
-      "beat": "B04",
-      "anchored": true,
-      "asr_sim": 0.8
-    },
-    {
-      "word": "hain",
-      "start": 24.151,
-      "end": 24.349,
-      "beat": "B04",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Download",
-      "start": 24.349,
-      "end": 24.713,
-      "beat": "B04",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "Switch",
-      "start": 24.896,
-      "end": 25.078,
-      "beat": "B04",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "ON",
-      "start": 25.2,
-      "end": 25.382,
-      "beat": "B04",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "Copy-paste",
-      "start": 25.868,
-      "end": 26.111,
-      "beat": "B04",
-      "anchored": true,
-      "asr_sim": 0.556
-    },
-    {
-      "word": "Check",
-      "start": 26.354,
-      "end": 26.597,
-      "beat": "B04",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "Bas",
-      "start": 26.841,
-      "end": 26.962,
-      "beat": "B04",
-      "anchored": true,
-      "asr_sim": 0.667
-    },
-    {
-      "word": "Step",
-      "start": 28.297,
-      "end": 28.486,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "ek",
-      "start": 28.486,
-      "end": 28.676,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Instagram",
-      "start": 28.865,
-      "end": 29.054,
-      "beat": "B05",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "ki",
-      "start": 29.243,
-      "end": 29.432,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "site",
-      "start": 29.432,
-      "end": 29.621,
-      "beat": "B05",
-      "anchored": true,
-      "asr_sim": 0.571
-    },
-    {
-      "word": "se",
-      "start": 29.697,
-      "end": 29.773,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Mac",
-      "start": 29.773,
-      "end": 29.848,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "ke",
-      "start": 29.848,
-      "end": 29.924,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "liye",
-      "start": 29.924,
-      "end": 30.0,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Edits",
-      "start": 30.0,
-      "end": 30.757,
-      "beat": "B05",
-      "anchored": true,
-      "asr_sim": 0.625
-    },
-    {
-      "word": "download",
-      "start": 30.883,
-      "end": 31.514,
-      "beat": "B05",
-      "anchored": true,
-      "asr_sim": 0.889
-    },
-    {
-      "word": "karo",
-      "start": 31.535,
-      "end": 31.556,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "aur",
-      "start": 31.556,
-      "end": 31.577,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "apne",
-      "start": 31.577,
-      "end": 31.587,
-      "beat": "B05",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "Instagram",
-      "start": 32.018,
-      "end": 32.207,
-      "beat": "B05",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "se",
-      "start": 32.523,
-      "end": 32.838,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "sign",
-      "start": 32.838,
-      "end": 32.901,
-      "beat": "B05",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "in",
-      "start": 32.964,
-      "end": 33.469,
-      "beat": "B05",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "karo",
-      "start": 33.524,
-      "end": 33.579,
-      "beat": "B05",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Step",
-      "start": 33.759,
-      "end": 34.047,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "do",
-      "start": 34.047,
-      "end": 34.335,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.143
-    },
-    {
-      "word": "Settings",
-      "start": 34.623,
-      "end": 35.274,
-      "beat": "B06",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "kholo",
-      "start": 35.372,
-      "end": 35.47,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Automation",
-      "start": 35.47,
-      "end": 35.665,
-      "beat": "B06",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "pe",
-      "start": 35.91,
-      "end": 36.154,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "jao",
-      "start": 36.154,
-      "end": 36.398,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "aur",
-      "start": 36.398,
-      "end": 36.643,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.333
-    },
-    {
-      "word": "Enable",
-      "start": 36.643,
-      "end": 36.773,
-      "beat": "B06",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "Automation",
-      "start": 37.034,
-      "end": 37.229,
-      "beat": "B06",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "Server",
-      "start": 37.425,
-      "end": 37.555,
-      "beat": "B06",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "on",
-      "start": 37.946,
-      "end": 37.956,
-      "beat": "B06",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "karo",
-      "start": 38.141,
-      "end": 38.337,
-      "beat": "B06",
-      "anchored": true,
-      "asr_sim": 0.8
-    },
-    {
-      "word": "Wahin",
-      "start": 38.344,
-      "end": 38.35,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Claude",
-      "start": 38.351,
-      "end": 38.361,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Code",
-      "start": 38.361,
-      "end": 38.371,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "ke",
-      "start": 38.374,
-      "end": 38.384,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "liye",
-      "start": 38.391,
-      "end": 38.391,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "ek",
-      "start": 38.392,
-      "end": 38.391,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Copy",
-      "start": 38.392,
-      "end": 38.391,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "button",
-      "start": 38.392,
-      "end": 38.391,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "milega",
-      "start": 38.392,
-      "end": 38.402,
-      "beat": "B06",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Step",
-      "start": 38.582,
-      "end": 38.912,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "teen",
-      "start": 39.242,
-      "end": 39.252,
-      "beat": "B07",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "Copy",
-      "start": 39.273,
-      "end": 39.305,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "dabao",
-      "start": 39.305,
-      "end": 39.336,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Ab",
-      "start": 39.336,
-      "end": 39.368,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Terminal",
-      "start": 39.368,
-      "end": 39.399,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "kholo",
-      "start": 39.399,
-      "end": 39.431,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "paste",
-      "start": 39.431,
-      "end": 39.462,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "karo",
-      "start": 39.462,
-      "end": 39.755,
-      "beat": "B07",
-      "anchored": true,
-      "asr_sim": 0.8
-    },
-    {
-      "word": "Enter",
-      "start": 39.789,
-      "end": 39.823,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Dhyan",
-      "start": 39.823,
-      "end": 39.858,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "se",
-      "start": 39.858,
-      "end": 39.892,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "yeh",
-      "start": 39.892,
-      "end": 39.926,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Terminal",
-      "start": 39.926,
-      "end": 39.96,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "mein",
-      "start": 39.96,
-      "end": 39.994,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "jaata",
-      "start": 39.994,
-      "end": 40.029,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "hai",
-      "start": 40.029,
-      "end": 40.063,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Claude",
-      "start": 40.063,
-      "end": 40.097,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.167
-    },
-    {
-      "word": "ki",
-      "start": 40.097,
-      "end": 40.131,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "chat",
-      "start": 40.131,
-      "end": 40.165,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "mein",
-      "start": 40.165,
-      "end": 40.2,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "nahi",
-      "start": 40.2,
-      "end": 40.234,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Phir",
-      "start": 40.234,
-      "end": 40.268,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Claude",
-      "start": 40.268,
-      "end": 40.415,
-      "beat": "B07",
-      "anchored": true,
-      "asr_sim": 0.833
-    },
-    {
-      "word": "Desktop",
-      "start": 40.588,
-      "end": 40.761,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.143
-    },
-    {
-      "word": "ko",
-      "start": 40.804,
-      "end": 40.999,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "poora",
-      "start": 41.082,
-      "end": 41.305,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "band",
-      "start": 41.453,
-      "end": 41.713,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "karo",
-      "start": 41.962,
-      "end": 41.961,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "aur",
-      "start": 41.962,
-      "end": 41.961,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "dobara",
-      "start": 41.962,
-      "end": 41.961,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "kholo",
-      "start": 41.962,
-      "end": 41.972,
-      "beat": "B07",
-      "anchored": false,
-      "asr_sim": 0.2
-    },
-    {
-      "word": "Step",
-      "start": 42.152,
-      "end": 42.186,
-      "beat": "B08",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "chaar",
-      "start": 42.186,
-      "end": 42.219,
-      "beat": "B08",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Claude",
-      "start": 42.219,
-      "end": 42.253,
-      "beat": "B08",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "se",
-      "start": 42.253,
-      "end": 42.286,
-      "beat": "B08",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "poochho",
-      "start": 42.286,
-      "end": 42.32,
-      "beat": "B08",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Edits",
-      "start": 42.353,
-      "end": 42.571,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "ke",
-      "start": 42.717,
-      "end": 42.79,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "tools",
-      "start": 42.936,
-      "end": 43.009,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "kya",
-      "start": 43.155,
-      "end": 43.301,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "hain",
-      "start": 43.446,
-      "end": 43.519,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 0.75
-    },
-    {
-      "word": "Agar",
-      "start": 43.884,
-      "end": 44.03,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "list",
-      "start": 44.832,
-      "end": 44.905,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "aa",
-      "start": 45.123,
-      "end": 45.342,
-      "beat": "B08",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "gayi",
-      "start": 45.342,
-      "end": 45.415,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 0.75
-    },
-    {
-      "word": "toh",
-      "start": 45.707,
-      "end": 45.717,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 0.667
-    },
-    {
-      "word": "connected",
-      "start": 46.436,
-      "end": 46.582,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 0.778
-    },
-    {
-      "word": "Ho",
-      "start": 47.676,
-      "end": 47.748,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "gaya",
-      "start": 47.894,
-      "end": 48.04,
-      "beat": "B08",
-      "anchored": true,
-      "asr_sim": 0.75
-    },
-    {
-      "word": "Ab",
-      "start": 48.803,
-      "end": 49.37,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "asli",
-      "start": 49.37,
-      "end": 49.937,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "maza",
-      "start": 49.937,
-      "end": 50.504,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.167
-    },
-    {
-      "word": "Bas",
-      "start": 50.504,
-      "end": 51.07,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "ek",
-      "start": 51.07,
-      "end": 51.637,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.2
-    },
-    {
-      "word": "line",
-      "start": 52.204,
-      "end": 52.262,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "likho",
-      "start": 52.377,
-      "end": 52.666,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 0.6
-    },
-    {
-      "word": "Edits",
-      "start": 53.083,
-      "end": 53.199,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "mein",
-      "start": 53.314,
-      "end": 53.324,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "in",
-      "start": 53.545,
-      "end": 53.555,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "clips",
-      "start": 53.718,
-      "end": 53.833,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "se",
-      "start": 54.034,
-      "end": 54.236,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "vertical",
-      "start": 54.236,
-      "end": 54.525,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 0.8
-    },
-    {
-      "word": "video",
-      "start": 54.582,
-      "end": 54.697,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "banao",
-      "start": 54.87,
-      "end": 55.101,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 0.8
-    },
-    {
-      "word": "subtitles",
-      "start": 55.332,
-      "end": 56.023,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 0.889
-    },
-    {
-      "word": "ke",
-      "start": 56.081,
-      "end": 56.139,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "saath",
-      "start": 56.139,
-      "end": 56.196,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "aur",
-      "start": 56.196,
-      "end": 56.254,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.333
-    },
-    {
-      "word": "upbeat",
-      "start": 56.254,
-      "end": 56.484,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "music",
-      "start": 56.6,
-      "end": 57.176,
-      "beat": "B09",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "ke",
-      "start": 57.363,
-      "end": 57.551,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "saath",
-      "start": 57.728,
-      "end": 57.738,
-      "beat": "B09",
-      "anchored": false,
-      "asr_sim": 0.2
-    },
-    {
-      "word": "Aur",
-      "start": 57.918,
-      "end": 58.211,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.333
-    },
-    {
-      "word": "dekho",
-      "start": 58.211,
-      "end": 58.504,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Timeline",
-      "start": 58.504,
-      "end": 58.797,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.125
-    },
-    {
-      "word": "pe",
-      "start": 58.797,
-      "end": 59.09,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "sab",
-      "start": 59.09,
-      "end": 59.382,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "aa",
-      "start": 59.382,
-      "end": 59.675,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "gaya",
-      "start": 59.675,
-      "end": 59.968,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Haath",
-      "start": 59.968,
-      "end": 60.261,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "se",
-      "start": 60.261,
-      "end": 60.554,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.2
-    },
-    {
-      "word": "tweak",
-      "start": 60.554,
-      "end": 60.847,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "karo",
-      "start": 60.847,
-      "end": 61.139,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "aur",
-      "start": 61.139,
-      "end": 61.432,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "seedha",
-      "start": 61.432,
-      "end": 61.725,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "post",
-      "start": 62.018,
-      "end": 62.298,
-      "beat": "B10",
-      "anchored": true,
-      "asr_sim": 0.667
-    },
-    {
-      "word": "karo",
-      "start": 62.325,
-      "end": 62.353,
-      "beat": "B10",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Atak",
-      "start": 62.533,
-      "end": 62.973,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "gaye",
-      "start": 62.973,
-      "end": 63.413,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Koi",
-      "start": 63.413,
-      "end": 63.853,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.125
-    },
-    {
-      "word": "baat",
-      "start": 63.853,
-      "end": 64.292,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "nahi",
-      "start": 64.292,
-      "end": 64.732,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Teen",
-      "start": 64.732,
-      "end": 65.172,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.143
-    },
-    {
-      "word": "fix",
-      "start": 65.612,
-      "end": 65.719,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.6
-    },
-    {
-      "word": "Ek",
-      "start": 66.418,
-      "end": 67.118,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.167
-    },
-    {
-      "word": "Claude",
-      "start": 67.118,
-      "end": 67.279,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.667
-    },
-    {
-      "word": "ko",
-      "start": 67.332,
-      "end": 67.386,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Edits",
-      "start": 67.386,
-      "end": 67.655,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.714
-    },
-    {
-      "word": "ke",
-      "start": 67.763,
-      "end": 67.817,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "tools",
-      "start": 67.87,
-      "end": 67.924,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "nahi",
-      "start": 68.032,
-      "end": 68.139,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "dikh",
-      "start": 68.193,
-      "end": 68.354,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.8
-    },
-    {
-      "word": "rahe",
-      "start": 68.542,
-      "end": 68.731,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "Claude",
-      "start": 68.731,
-      "end": 68.838,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.667
-    },
-    {
-      "word": "Desktop",
-      "start": 68.946,
-      "end": 69.161,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "ko",
-      "start": 69.269,
-      "end": 69.322,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "poora",
-      "start": 69.555,
-      "end": 69.789,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.1
-    },
-    {
-      "word": "band",
-      "start": 69.789,
-      "end": 70.022,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "karo",
-      "start": 70.022,
-      "end": 70.129,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "dobara",
-      "start": 70.398,
-      "end": 70.613,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.833
-    },
-    {
-      "word": "kholo",
-      "start": 70.882,
-      "end": 71.043,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.4
-    },
-    {
-      "word": "Do",
-      "start": 71.453,
-      "end": 71.863,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.2
-    },
-    {
-      "word": "command",
-      "start": 71.863,
-      "end": 71.971,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "Claude",
-      "start": 72.509,
-      "end": 72.563,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "ki",
-      "start": 72.697,
-      "end": 72.831,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "chat",
-      "start": 72.831,
-      "end": 72.885,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "mein",
-      "start": 72.993,
-      "end": 73.1,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "paste",
-      "start": 73.1,
-      "end": 73.531,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "kar",
-      "start": 73.907,
-      "end": 74.284,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.333
-    },
-    {
-      "word": "di",
-      "start": 74.284,
-      "end": 74.66,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Terminal",
-      "start": 74.66,
-      "end": 74.821,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "mein",
-      "start": 74.929,
-      "end": 74.939,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "chalao",
-      "start": 75.126,
-      "end": 75.323,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Teen",
-      "start": 75.323,
-      "end": 75.52,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Edits",
-      "start": 75.52,
-      "end": 76.327,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 0.625
-    },
-    {
-      "word": "abhi",
-      "start": 76.516,
-      "end": 76.704,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "home",
-      "start": 76.704,
-      "end": 76.757,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "screen",
-      "start": 76.811,
-      "end": 76.919,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "pe",
-      "start": 77.107,
-      "end": 77.295,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "hai",
-      "start": 77.296,
-      "end": 77.484,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Ek",
-      "start": 77.484,
-      "end": 77.672,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "project",
-      "start": 77.672,
-      "end": 77.779,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "kholo",
-      "start": 78.048,
-      "end": 78.317,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "tab",
-      "start": 78.317,
-      "end": 78.586,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "editing",
-      "start": 78.586,
-      "end": 78.747,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "tools",
-      "start": 78.855,
-      "end": 79.661,
-      "beat": "B11",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "aate",
-      "start": 79.688,
-      "end": 79.715,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "hain",
-      "start": 79.732,
-      "end": 79.742,
-      "beat": "B11",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "Poora",
-      "start": 79.922,
-      "end": 80.191,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.167
-    },
-    {
-      "word": "guide",
-      "start": 80.191,
-      "end": 80.461,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.2
-    },
-    {
-      "word": "chahiye",
-      "start": 80.461,
-      "end": 80.73,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.286
-    },
-    {
-      "word": "Comment",
-      "start": 81.0,
-      "end": 81.196,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "karo",
-      "start": 82.073,
-      "end": 82.949,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.25
-    },
-    {
-      "word": "EDIT",
-      "start": 82.949,
-      "end": 83.826,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.364
-    },
-    {
-      "word": "Saare",
-      "start": 83.826,
-      "end": 83.957,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 0.4
-    },
-    {
-      "word": "steps",
-      "start": 84.153,
-      "end": 84.283,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 1.0
-    },
-    {
-      "word": "DM",
-      "start": 84.414,
-      "end": 84.545,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "mein",
-      "start": 84.545,
-      "end": 84.555,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "aa",
-      "start": 84.882,
-      "end": 85.22,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "jayenge",
-      "start": 85.22,
-      "end": 85.558,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.222
-    },
-    {
-      "word": "Aur",
-      "start": 85.558,
-      "end": 85.895,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.333
-    },
-    {
-      "word": "ek",
-      "start": 85.895,
-      "end": 86.232,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.0
-    },
-    {
-      "word": "baat",
-      "start": 86.232,
-      "end": 86.57,
-      "beat": "B12",
-      "anchored": false,
-      "asr_sim": 0.333
-    },
-    {
-      "word": "yeh",
-      "start": 86.57,
-      "end": 86.636,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 0.667
-    },
-    {
-      "word": "reel",
-      "start": 86.962,
-      "end": 86.972,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 0.75
-    },
-    {
-      "word": "bhi",
-      "start": 87.354,
-      "end": 87.485,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 0.75
-    },
-    {
-      "word": "Claude",
-      "start": 88.857,
-      "end": 88.988,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "ne",
-      "start": 89.119,
-      "end": 89.184,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 0.5
-    },
-    {
-      "word": "banayi",
-      "start": 89.315,
-      "end": 89.511,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 0.833
-    },
-    {
-      "word": "hai",
-      "start": 89.576,
-      "end": 89.707,
-      "beat": "B12",
-      "anchored": true,
-      "asr_sim": 1.0
-    }
-  ]
+ "version": "v3_elevenlabs",
+ "voice_file": "voice/voice_v3.wav",
+ "voice_duration": 68.284,
+ "total_duration": 68.884,
+ "sample_rate": 48000,
+ "beats": [
+  {
+   "id": "B01",
+   "start": 0.0,
+   "end": 5.601,
+   "text": "Maine Claude ko Instagram Edits se jod diya. Ab edit, bolkar hota hai."
+  },
+  {
+   "id": "B02",
+   "start": 5.601,
+   "end": 10.943,
+   "text": "Dekho. Ek prompt, aur clips, subtitles, music, sab set."
+  },
+  {
+   "id": "B03",
+   "start": 10.943,
+   "end": 16.232,
+   "text": "Par Apple silicon Mac chahiye. Aur connect karte waqt log atak jaate hain."
+  },
+  {
+   "id": "B04",
+   "start": 16.232,
+   "end": 21.083,
+   "text": "Bas chaar step. Download. Switch on. Copy paste. Check."
+  },
+  {
+   "id": "B05",
+   "start": 21.083,
+   "end": 25.523,
+   "text": "Step ek. Edits download karo, aur Instagram se sign in."
+  },
+  {
+   "id": "B06",
+   "start": 25.523,
+   "end": 30.941,
+   "text": "Step do. Settings mein Automation on karo, aur Claude Code ka Copy dabao."
+  },
+  {
+   "id": "B07",
+   "start": 30.941,
+   "end": 37.433,
+   "text": "Step teen. Terminal mein paste karo, Enter. Chat mein nahi. Phir Claude restart karo."
+  },
+  {
+   "id": "B08",
+   "start": 37.433,
+   "end": 42.904,
+   "text": "Step chaar. Claude se Edits ke tools poochho. List aayi? Connected!"
+  },
+  {
+   "id": "B09",
+   "start": 42.904,
+   "end": 48.706,
+   "text": "Ab asli maza. Bolo, in clips se reel banao, subtitles aur music ke saath."
+  },
+  {
+   "id": "B10",
+   "start": 48.706,
+   "end": 52.455,
+   "text": "Sab timeline pe aa gaya. Thoda tweak, aur post."
+  },
+  {
+   "id": "B11",
+   "start": 52.455,
+   "end": 62.039,
+   "text": "Atak gaye? Teen fix. Tools nahi dikhe? Claude restart karo. Command chat mein gayi? Terminal mein chalao. Edits home pe hai? Project kholo."
+  },
+  {
+   "id": "B12",
+   "start": 62.039,
+   "end": 68.284,
+   "text": "Guide chahiye? Comment karo EDIT, DM kar dunga. Aur haan, yeh reel bhi Claude ne banayi."
+  }
+ ],
+ "words": [
+  {
+   "word": "Maine",
+   "start": 0.2,
+   "end": 0.48,
+   "beat": "B01",
+   "punct": ""
+  },
+  {
+   "word": "Claude",
+   "start": 0.48,
+   "end": 0.84,
+   "beat": "B01",
+   "punct": ""
+  },
+  {
+   "word": "ko",
+   "start": 0.84,
+   "end": 1.2,
+   "beat": "B01",
+   "punct": ""
+  },
+  {
+   "word": "Instagram",
+   "start": 1.2,
+   "end": 1.68,
+   "beat": "B01",
+   "punct": ""
+  },
+  {
+   "word": "Edits",
+   "start": 1.68,
+   "end": 2.08,
+   "beat": "B01",
+   "punct": ""
+  },
+  {
+   "word": "se",
+   "start": 2.08,
+   "end": 2.48,
+   "beat": "B01",
+   "punct": ""
+  },
+  {
+   "word": "jod",
+   "start": 2.48,
+   "end": 2.88,
+   "beat": "B01",
+   "punct": ""
+  },
+  {
+   "word": "diya",
+   "start": 2.88,
+   "end": 3.28,
+   "beat": "B01",
+   "punct": "."
+  },
+  {
+   "word": "Ab",
+   "start": 3.28,
+   "end": 3.68,
+   "beat": "B01",
+   "punct": ""
+  },
+  {
+   "word": "edit",
+   "start": 3.68,
+   "end": 4.217,
+   "beat": "B01",
+   "punct": ","
+  },
+  {
+   "word": "bolkar",
+   "start": 4.217,
+   "end": 4.753,
+   "beat": "B01",
+   "punct": ""
+  },
+  {
+   "word": "hota",
+   "start": 4.753,
+   "end": 5.29,
+   "beat": "B01",
+   "punct": ""
+  },
+  {
+   "word": "hai",
+   "start": 5.29,
+   "end": 5.827,
+   "beat": "B01",
+   "punct": "."
+  },
+  {
+   "word": "Dekho",
+   "start": 5.827,
+   "end": 6.363,
+   "beat": "B02",
+   "punct": "."
+  },
+  {
+   "word": "Ek",
+   "start": 6.363,
+   "end": 6.9,
+   "beat": "B02",
+   "punct": ""
+  },
+  {
+   "word": "prompt",
+   "start": 6.9,
+   "end": 7.3,
+   "beat": "B02",
+   "punct": ","
+  },
+  {
+   "word": "aur",
+   "start": 7.3,
+   "end": 7.7,
+   "beat": "B02",
+   "punct": ""
+  },
+  {
+   "word": "clips",
+   "start": 7.7,
+   "end": 8.32,
+   "beat": "B02",
+   "punct": ","
+  },
+  {
+   "word": "subtitles",
+   "start": 8.42,
+   "end": 9.04,
+   "beat": "B02",
+   "punct": ","
+  },
+  {
+   "word": "music",
+   "start": 9.38,
+   "end": 9.9,
+   "beat": "B02",
+   "punct": ","
+  },
+  {
+   "word": "sab",
+   "start": 9.9,
+   "end": 10.42,
+   "beat": "B02",
+   "punct": ""
+  },
+  {
+   "word": "set",
+   "start": 10.42,
+   "end": 10.94,
+   "beat": "B02",
+   "punct": "."
+  },
+  {
+   "word": "Par",
+   "start": 10.94,
+   "end": 11.46,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "Apple",
+   "start": 11.46,
+   "end": 11.94,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "silicon",
+   "start": 11.94,
+   "end": 12.34,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "Mac",
+   "start": 12.34,
+   "end": 12.752,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "chahiye",
+   "start": 12.752,
+   "end": 13.163,
+   "beat": "B03",
+   "punct": "."
+  },
+  {
+   "word": "Aur",
+   "start": 13.163,
+   "end": 13.575,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "connect",
+   "start": 13.575,
+   "end": 13.987,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "karte",
+   "start": 13.987,
+   "end": 14.398,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "waqt",
+   "start": 14.398,
+   "end": 14.81,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "log",
+   "start": 14.81,
+   "end": 15.222,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "atak",
+   "start": 15.222,
+   "end": 15.633,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "jaate",
+   "start": 15.633,
+   "end": 16.045,
+   "beat": "B03",
+   "punct": ""
+  },
+  {
+   "word": "hain",
+   "start": 16.045,
+   "end": 16.457,
+   "beat": "B03",
+   "punct": "."
+  },
+  {
+   "word": "Bas",
+   "start": 16.457,
+   "end": 16.868,
+   "beat": "B04",
+   "punct": ""
+  },
+  {
+   "word": "chaar",
+   "start": 16.868,
+   "end": 17.28,
+   "beat": "B04",
+   "punct": ""
+  },
+  {
+   "word": "step",
+   "start": 17.28,
+   "end": 17.84,
+   "beat": "B04",
+   "punct": "."
+  },
+  {
+   "word": "Download",
+   "start": 17.84,
+   "end": 18.46,
+   "beat": "B04",
+   "punct": "."
+  },
+  {
+   "word": "Switch",
+   "start": 18.56,
+   "end": 19.02,
+   "beat": "B04",
+   "punct": ""
+  },
+  {
+   "word": "on",
+   "start": 19.02,
+   "end": 19.48,
+   "beat": "B04",
+   "punct": "."
+  },
+  {
+   "word": "Copy",
+   "start": 19.48,
+   "end": 19.88,
+   "beat": "B04",
+   "punct": ""
+  },
+  {
+   "word": "paste",
+   "start": 19.88,
+   "end": 20.44,
+   "beat": "B04",
+   "punct": "."
+  },
+  {
+   "word": "Check",
+   "start": 20.44,
+   "end": 21.06,
+   "beat": "B04",
+   "punct": "."
+  },
+  {
+   "word": "Step",
+   "start": 21.24,
+   "end": 21.84,
+   "beat": "B05",
+   "punct": ""
+  },
+  {
+   "word": "ek",
+   "start": 21.84,
+   "end": 22.44,
+   "beat": "B05",
+   "punct": "."
+  },
+  {
+   "word": "Edits",
+   "start": 22.44,
+   "end": 23.0,
+   "beat": "B05",
+   "punct": ""
+  },
+  {
+   "word": "download",
+   "start": 23.0,
+   "end": 23.373,
+   "beat": "B05",
+   "punct": ""
+  },
+  {
+   "word": "karo",
+   "start": 23.373,
+   "end": 23.747,
+   "beat": "B05",
+   "punct": ","
+  },
+  {
+   "word": "aur",
+   "start": 23.747,
+   "end": 24.12,
+   "beat": "B05",
+   "punct": ""
+  },
+  {
+   "word": "Instagram",
+   "start": 24.12,
+   "end": 24.52,
+   "beat": "B05",
+   "punct": ""
+  },
+  {
+   "word": "se",
+   "start": 24.52,
+   "end": 24.92,
+   "beat": "B05",
+   "punct": ""
+  },
+  {
+   "word": "sign",
+   "start": 24.92,
+   "end": 25.28,
+   "beat": "B05",
+   "punct": ""
+  },
+  {
+   "word": "in",
+   "start": 25.28,
+   "end": 25.64,
+   "beat": "B05",
+   "punct": "."
+  },
+  {
+   "word": "Step",
+   "start": 25.64,
+   "end": 26.2,
+   "beat": "B06",
+   "punct": ""
+  },
+  {
+   "word": "do",
+   "start": 26.2,
+   "end": 26.76,
+   "beat": "B06",
+   "punct": "."
+  },
+  {
+   "word": "Settings",
+   "start": 26.76,
+   "end": 27.2,
+   "beat": "B06",
+   "punct": ""
+  },
+  {
+   "word": "mein",
+   "start": 27.2,
+   "end": 27.64,
+   "beat": "B06",
+   "punct": ""
+  },
+  {
+   "word": "Automation",
+   "start": 27.64,
+   "end": 27.994,
+   "beat": "B06",
+   "punct": ""
+  },
+  {
+   "word": "on",
+   "start": 27.994,
+   "end": 28.349,
+   "beat": "B06",
+   "punct": ""
+  },
+  {
+   "word": "karo",
+   "start": 28.349,
+   "end": 28.703,
+   "beat": "B06",
+   "punct": ","
+  },
+  {
+   "word": "aur",
+   "start": 28.703,
+   "end": 29.057,
+   "beat": "B06",
+   "punct": ""
+  },
+  {
+   "word": "Claude",
+   "start": 29.057,
+   "end": 29.411,
+   "beat": "B06",
+   "punct": ""
+  },
+  {
+   "word": "Code",
+   "start": 29.411,
+   "end": 29.766,
+   "beat": "B06",
+   "punct": ""
+  },
+  {
+   "word": "ka",
+   "start": 29.766,
+   "end": 30.12,
+   "beat": "B06",
+   "punct": ""
+  },
+  {
+   "word": "Copy",
+   "start": 30.12,
+   "end": 30.6,
+   "beat": "B06",
+   "punct": ""
+  },
+  {
+   "word": "dabao",
+   "start": 30.6,
+   "end": 31.08,
+   "beat": "B06",
+   "punct": "."
+  },
+  {
+   "word": "Step",
+   "start": 31.08,
+   "end": 31.65,
+   "beat": "B07",
+   "punct": ""
+  },
+  {
+   "word": "teen",
+   "start": 31.65,
+   "end": 32.22,
+   "beat": "B07",
+   "punct": "."
+  },
+  {
+   "word": "Terminal",
+   "start": 32.22,
+   "end": 32.62,
+   "beat": "B07",
+   "punct": ""
+  },
+  {
+   "word": "mein",
+   "start": 32.62,
+   "end": 33.02,
+   "beat": "B07",
+   "punct": ""
+  },
+  {
+   "word": "paste",
+   "start": 33.02,
+   "end": 33.45,
+   "beat": "B07",
+   "punct": ""
+  },
+  {
+   "word": "karo",
+   "start": 33.45,
+   "end": 33.88,
+   "beat": "B07",
+   "punct": ","
+  },
+  {
+   "word": "Enter",
+   "start": 33.88,
+   "end": 34.31,
+   "beat": "B07",
+   "punct": "."
+  },
+  {
+   "word": "Chat",
+   "start": 34.31,
+   "end": 34.74,
+   "beat": "B07",
+   "punct": ""
+  },
+  {
+   "word": "mein",
+   "start": 34.74,
+   "end": 35.17,
+   "beat": "B07",
+   "punct": ""
+  },
+  {
+   "word": "nahi",
+   "start": 35.17,
+   "end": 35.6,
+   "beat": "B07",
+   "punct": "."
+  },
+  {
+   "word": "Phir",
+   "start": 35.6,
+   "end": 36.03,
+   "beat": "B07",
+   "punct": ""
+  },
+  {
+   "word": "Claude",
+   "start": 36.03,
+   "end": 36.46,
+   "beat": "B07",
+   "punct": ""
+  },
+  {
+   "word": "restart",
+   "start": 36.46,
+   "end": 37.02,
+   "beat": "B07",
+   "punct": ""
+  },
+  {
+   "word": "karo",
+   "start": 37.02,
+   "end": 37.58,
+   "beat": "B07",
+   "punct": "."
+  },
+  {
+   "word": "Step",
+   "start": 37.58,
+   "end": 38.04,
+   "beat": "B08",
+   "punct": ""
+  },
+  {
+   "word": "chaar",
+   "start": 38.04,
+   "end": 38.5,
+   "beat": "B08",
+   "punct": "."
+  },
+  {
+   "word": "Claude",
+   "start": 38.5,
+   "end": 38.96,
+   "beat": "B08",
+   "punct": ""
+  },
+  {
+   "word": "se",
+   "start": 38.96,
+   "end": 39.42,
+   "beat": "B08",
+   "punct": ""
+  },
+  {
+   "word": "Edits",
+   "start": 39.42,
+   "end": 39.78,
+   "beat": "B08",
+   "punct": ""
+  },
+  {
+   "word": "ke",
+   "start": 39.78,
+   "end": 40.14,
+   "beat": "B08",
+   "punct": ""
+  },
+  {
+   "word": "tools",
+   "start": 40.14,
+   "end": 40.62,
+   "beat": "B08",
+   "punct": ""
+  },
+  {
+   "word": "poochho",
+   "start": 40.62,
+   "end": 41.1,
+   "beat": "B08",
+   "punct": "."
+  },
+  {
+   "word": "List",
+   "start": 41.1,
+   "end": 41.58,
+   "beat": "B08",
+   "punct": ""
+  },
+  {
+   "word": "aayi",
+   "start": 41.58,
+   "end": 42.06,
+   "beat": "B08",
+   "punct": "?"
+  },
+  {
+   "word": "Connected",
+   "start": 42.06,
+   "end": 42.65,
+   "beat": "B08",
+   "punct": "!"
+  },
+  {
+   "word": "Ab",
+   "start": 42.65,
+   "end": 43.24,
+   "beat": "B09",
+   "punct": ""
+  },
+  {
+   "word": "asli",
+   "start": 43.24,
+   "end": 43.83,
+   "beat": "B09",
+   "punct": ""
+  },
+  {
+   "word": "maza",
+   "start": 43.83,
+   "end": 44.42,
+   "beat": "B09",
+   "punct": "."
+  },
+  {
+   "word": "Bolo",
+   "start": 44.42,
+   "end": 44.86,
+   "beat": "B09",
+   "punct": ","
+  },
+  {
+   "word": "in",
+   "start": 44.86,
+   "end": 45.3,
+   "beat": "B09",
+   "punct": ""
+  },
+  {
+   "word": "clips",
+   "start": 45.3,
+   "end": 45.62,
+   "beat": "B09",
+   "punct": ""
+  },
+  {
+   "word": "se",
+   "start": 45.62,
+   "end": 45.94,
+   "beat": "B09",
+   "punct": ""
+  },
+  {
+   "word": "reel",
+   "start": 45.94,
+   "end": 46.26,
+   "beat": "B09",
+   "punct": ""
+  },
+  {
+   "word": "banao",
+   "start": 46.26,
+   "end": 46.82,
+   "beat": "B09",
+   "punct": ","
+  },
+  {
+   "word": "subtitles",
+   "start": 46.82,
+   "end": 47.26,
+   "beat": "B09",
+   "punct": ""
+  },
+  {
+   "word": "aur",
+   "start": 47.26,
+   "end": 47.7,
+   "beat": "B09",
+   "punct": ""
+  },
+  {
+   "word": "music",
+   "start": 47.7,
+   "end": 48.04,
+   "beat": "B09",
+   "punct": ""
+  },
+  {
+   "word": "ke",
+   "start": 48.04,
+   "end": 48.38,
+   "beat": "B09",
+   "punct": ""
+  },
+  {
+   "word": "saath",
+   "start": 48.38,
+   "end": 48.72,
+   "beat": "B09",
+   "punct": "."
+  },
+  {
+   "word": "Sab",
+   "start": 48.72,
+   "end": 49.06,
+   "beat": "B10",
+   "punct": ""
+  },
+  {
+   "word": "timeline",
+   "start": 49.06,
+   "end": 49.444,
+   "beat": "B10",
+   "punct": ""
+  },
+  {
+   "word": "pe",
+   "start": 49.444,
+   "end": 49.828,
+   "beat": "B10",
+   "punct": ""
+  },
+  {
+   "word": "aa",
+   "start": 49.828,
+   "end": 50.212,
+   "beat": "B10",
+   "punct": ""
+  },
+  {
+   "word": "gaya",
+   "start": 50.212,
+   "end": 50.596,
+   "beat": "B10",
+   "punct": "."
+  },
+  {
+   "word": "Thoda",
+   "start": 50.596,
+   "end": 50.98,
+   "beat": "B10",
+   "punct": ""
+  },
+  {
+   "word": "tweak",
+   "start": 50.98,
+   "end": 51.38,
+   "beat": "B10",
+   "punct": ","
+  },
+  {
+   "word": "aur",
+   "start": 51.38,
+   "end": 51.78,
+   "beat": "B10",
+   "punct": ""
+  },
+  {
+   "word": "post",
+   "start": 51.78,
+   "end": 52.34,
+   "beat": "B10",
+   "punct": "."
+  },
+  {
+   "word": "Atak",
+   "start": 52.34,
+   "end": 52.9,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "gaye",
+   "start": 52.9,
+   "end": 53.46,
+   "beat": "B11",
+   "punct": "?"
+  },
+  {
+   "word": "Teen",
+   "start": 53.46,
+   "end": 54.02,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "fix",
+   "start": 54.02,
+   "end": 54.58,
+   "beat": "B11",
+   "punct": "."
+  },
+  {
+   "word": "Tools",
+   "start": 54.58,
+   "end": 54.953,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "nahi",
+   "start": 54.953,
+   "end": 55.327,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "dikhe",
+   "start": 55.327,
+   "end": 55.7,
+   "beat": "B11",
+   "punct": "?"
+  },
+  {
+   "word": "Claude",
+   "start": 55.7,
+   "end": 56.1,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "restart",
+   "start": 56.1,
+   "end": 56.68,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "karo",
+   "start": 56.68,
+   "end": 57.26,
+   "beat": "B11",
+   "punct": "."
+  },
+  {
+   "word": "Command",
+   "start": 57.26,
+   "end": 57.58,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "chat",
+   "start": 57.58,
+   "end": 57.9,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "mein",
+   "start": 57.9,
+   "end": 58.22,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "gayi",
+   "start": 58.22,
+   "end": 58.54,
+   "beat": "B11",
+   "punct": "?"
+  },
+  {
+   "word": "Terminal",
+   "start": 58.54,
+   "end": 58.94,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "mein",
+   "start": 58.94,
+   "end": 59.34,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "chalao",
+   "start": 59.34,
+   "end": 59.74,
+   "beat": "B11",
+   "punct": "."
+  },
+  {
+   "word": "Edits",
+   "start": 59.74,
+   "end": 60.08,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "home",
+   "start": 60.08,
+   "end": 60.42,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "pe",
+   "start": 60.42,
+   "end": 60.76,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "hai",
+   "start": 60.76,
+   "end": 61.1,
+   "beat": "B11",
+   "punct": "?"
+  },
+  {
+   "word": "Project",
+   "start": 61.1,
+   "end": 61.62,
+   "beat": "B11",
+   "punct": ""
+  },
+  {
+   "word": "kholo",
+   "start": 61.62,
+   "end": 62.14,
+   "beat": "B11",
+   "punct": "."
+  },
+  {
+   "word": "Guide",
+   "start": 62.14,
+   "end": 62.63,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "chahiye",
+   "start": 62.63,
+   "end": 63.12,
+   "beat": "B12",
+   "punct": "?"
+  },
+  {
+   "word": "Comment",
+   "start": 63.12,
+   "end": 63.56,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "karo",
+   "start": 63.56,
+   "end": 64.0,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "EDIT",
+   "start": 64.0,
+   "end": 64.4,
+   "beat": "B12",
+   "punct": ","
+  },
+  {
+   "word": "DM",
+   "start": 64.4,
+   "end": 64.773,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "kar",
+   "start": 64.773,
+   "end": 65.147,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "dunga",
+   "start": 65.147,
+   "end": 65.52,
+   "beat": "B12",
+   "punct": "."
+  },
+  {
+   "word": "Aur",
+   "start": 65.52,
+   "end": 65.893,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "haan",
+   "start": 65.893,
+   "end": 66.267,
+   "beat": "B12",
+   "punct": ","
+  },
+  {
+   "word": "yeh",
+   "start": 66.267,
+   "end": 66.64,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "reel",
+   "start": 66.64,
+   "end": 66.92,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "bhi",
+   "start": 66.92,
+   "end": 67.2,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "Claude",
+   "start": 67.2,
+   "end": 67.48,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "ne",
+   "start": 67.48,
+   "end": 67.76,
+   "beat": "B12",
+   "punct": ""
+  },
+  {
+   "word": "banayi",
+   "start": 67.76,
+   "end": 68.26,
+   "beat": "B12",
+   "punct": "."
+  }
+ ]
 }

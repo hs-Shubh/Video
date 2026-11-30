@@ -54,30 +54,30 @@
 <div class="vign"></div>
 <div class="bg" id="s03-bg" style="background-image:url(assets/img/posters/edits_web_landing.jpg)"></div>
 <div class="scrim"></div>
-<div class="card" id="s03-card2" style="left:38px;top:537px;width:1004px;height:538px"><video id="s03-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="4.472"><source src="assets/footage/screen/edits_web_landing.mp4" type="video/mp4"></video><div class="gloss"></div></div>
+<div class="card" id="s03-card2" style="left:38px;top:537px;width:1004px;height:538px"><video id="s03-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="2.704"><source src="assets/footage/screen/edits_web_landing.mp4" type="video/mp4"></video><div class="gloss"></div></div>
 <div class="cardlab" id="s03-lab3" style="top:1101px">Mac with Apple silicon only</div>
-<div class="abs" id="s03-card5" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s03-v4" class="clip" muted playsinline preload="auto" data-start="4.472" data-duration="4.128"><source src="assets/footage/phone/IMG_5906.mp4" type="video/mp4"></video></div>
+<div class="abs" id="s03-card5" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s03-v4" class="clip" muted playsinline preload="auto" data-start="2.704" data-duration="2.496"><source src="assets/footage/phone/IMG_5906.mp4" type="video/mp4"></video></div>
 <div class="spill warn" id="s03-pill6" style="left:330px;top:250px"><svg viewBox="0 0 24 24" fill="none" stroke="#0B0F18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.6 2.6M15.4 15.4L18 18M6 18l2.6-2.6M15.4 8.6L18 6"/></svg><span>Apple silicon?</span></div>
 </div>
 <script>
 (function(){
-const S0=12.8333;
+const S0=10.9667;
 const L=t=>Math.max(0,+(t-S0).toFixed(4));
 const tl=gsap.timeline({paused:true});
-tl.fromTo("#s03-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:8.600,ease:"sine.inOut"},0);
+tl.fromTo("#s03-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:5.200,ease:"sine.inOut"},0);
 gsap.set("#s03-card2",{opacity:0});
 tl.fromTo("#s03-card2",{opacity:0,scale:0.965},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},0.000);
-tl.to("#s03-card2",{opacity:0,duration:0.22,ease:"power2.in"},4.372);
-tl.fromTo("#s03-v1",{scale:1.0},{scale:1.06,duration:4.472,ease:"none",transformOrigin:"50% 50%"},0.000);
+tl.to("#s03-card2",{opacity:0,duration:0.22,ease:"power2.in"},2.604);
+tl.fromTo("#s03-v1",{scale:1.0},{scale:1.06,duration:2.704,ease:"none",transformOrigin:"50% 50%"},0.000);
 gsap.set("#s03-lab3",{opacity:0});
 tl.fromTo("#s03-lab3",{opacity:0,y:14},{opacity:1,y:0,duration:0.3,ease:"power2.out"},0.250);
-tl.to("#s03-lab3",{opacity:0,duration:0.2},4.372);
+tl.to("#s03-lab3",{opacity:0,duration:0.2},2.604);
 gsap.set("#s03-card5",{opacity:0});
-tl.fromTo("#s03-card5",{opacity:0,scale:1.0},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},4.472);
-tl.fromTo("#s03-v4",{scale:1.06},{scale:1.0,duration:4.128,ease:"none",transformOrigin:"50% 50%"},4.472);
+tl.fromTo("#s03-card5",{opacity:0,scale:1.0},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},2.704);
+tl.fromTo("#s03-v4",{scale:1.06},{scale:1.0,duration:2.496,ease:"none",transformOrigin:"50% 50%"},2.704);
 gsap.set("#s03-pill6",{opacity:0});
-tl.fromTo("#s03-pill6",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.4,ease:"back.out(2.6)"},1.562);
-tl.to("#s03-pill6",{opacity:0,scale:0.8,duration:0.2},8.294);
+tl.fromTo("#s03-pill6",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.4,ease:"back.out(2.6)"},1.376);
+tl.to("#s03-pill6",{opacity:0,scale:0.8,duration:0.2},5.065);
 window.__timelines["s03"]=tl;
 })();
 </script>

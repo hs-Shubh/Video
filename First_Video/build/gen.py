@@ -14,18 +14,18 @@ BEATS = {b["id"]: b for b in T["beats"]}
 ORDER = [b["id"] for b in T["beats"]]
 
 HL_WORDS = {
-    "B01": {"bolkar"},
-    "B02": {"ek", "prompt", "apne", "aap"},
+    "B01": {"jod", "bolkar"},
+    "B02": {"ek", "prompt", "sab", "set"},
     "B03": {"apple", "silicon", "atak"},
-    "B04": {"chaar", "download", "switch", "on", "copy-paste", "check", "bas"},
-    "B05": {"download", "sign", "in"},
-    "B06": {"settings", "automation", "on", "copy"},
-    "B07": {"copy", "terminal", "enter", "poora"},
-    "B08": {"tools", "connected", "ho"},
-    "B09": {"maza"},
-    "B10": {"tweak", "post"},
-    "B11": {"teen", "ek", "poora", "do", "terminal", "project"},
-    "B12": {"guide", "edit", "claude"},
+    "B04": {"chaar", "download", "switch", "copy", "paste", "check"},
+    "B05": {"download", "sign"},
+    "B06": {"automation", "copy", "dabao"},
+    "B07": {"terminal", "chat", "restart"},
+    "B08": {"tools", "connected", "list"},
+    "B09": {"maza", "reel", "banao"},
+    "B10": {"timeline", "tweak", "post"},
+    "B11": {"teen", "fix", "restart", "terminal", "project"},
+    "B12": {"comment", "edit", "dm", "claude", "banayi"},
 }
 
 WORDS = []
@@ -85,18 +85,6 @@ def wt(beat, word, occ=1, fb=None):
         return fb
 
 
-# ---------- sound moments ----------
-sfx = {
-    "sting1": 0.0,
-    "whoosh_b02": round(BEATS["B02"]["start"] - 0.12, 3),
-    "impact": round((wt("B02", "Dekho") or BEATS["B02"]["start"] + 0.2) + 0.1, 3),
-    "toggle": round((wt("B06", "on") or BEATS["B06"]["start"] + 2.0) + 0.05, 3),
-    "chime1": round((wt("B08", "connected") or BEATS["B08"]["start"] + 3.0) + 0.05, 3),
-    "hit": round((wt("B10", "tweak") or BEATS["B10"]["start"] + 0.4) + 0.05, 3),
-    "sting2": round((wt("B12", "EDIT") or BEATS["B12"]["start"] + 4.0), 3),
-}
-sfx["riser"] = round(sfx["impact"] - 1.1, 3)
-
 # ---------- cuts snapped to the music beat grid ----------
 bj = json.load(open(ROOT + "/build/beats.json"))
 grid = sorted(set(round(x, 3) for x in bj["beats"]))
@@ -125,6 +113,24 @@ for bid in ORDER:
         cuts[bid] = snap(s - 2 * Fr, s - 6 * Fr, s + 2 * Fr)
     cuts[bid] = round(round(cuts[bid] * FPS) / FPS, 4)
 ends = {bid: (cuts[ORDER[i + 1]] if i + 1 < len(ORDER) else TOTAL) for i, bid in enumerate(ORDER)}
+
+# ---------- full sound design: (sfx file, time, gain dB) ----------
+sfx_moments = [("sting", 0.0, -14)]
+# a soft whoosh on every scene transition
+for bid in ORDER[1:]:
+    sfx_moments.append(("whoosh", round(cuts[bid] - 0.14, 3), -22))
+# riser lifting into the proof reveal and into the CTA
+sfx_moments.append(("riser", round(BEATS["B02"]["start"] - 1.2, 3), -23))
+sfx_moments.append(("riser", round(BEATS["B12"]["start"] - 1.3, 3), -22))
+# punctuating hits on the key moments
+sfx_moments.append(("impact", round((wt("B02", "Dekho") or BEATS["B02"]["start"]) + 0.08, 3), -15))
+sfx_moments.append(("click", round((wt("B06", "on") or BEATS["B06"]["start"] + 2.0) + 0.02, 3), -16))
+sfx_moments.append(("chime", round((wt("B08", "connected") or wt("B08", "List") or BEATS["B08"]["start"] + 3.0) + 0.03, 3), -15))
+sfx_moments.append(("hit", round((wt("B10", "tweak") or BEATS["B10"]["start"] + 0.4) + 0.03, 3), -15))
+sfx_moments.append(("impact", round((wt("B04", "chaar") or BEATS["B04"]["start"]) + 0.05, 3), -17))
+sfx_moments.append(("sting", round((wt("B12", "EDIT") or BEATS["B12"]["start"] + 2.0), 3), -13))
+sfx_moments = [(f, t, d) for f, t, d in sfx_moments if 0 <= t < TOTAL]
+sfx = {"moments": sfx_moments}
 
 # ---------- footage map ----------
 PH = "assets/footage/phone/"

@@ -54,20 +54,20 @@
 <div class="vign"></div>
 <div class="bg" id="s12-bg" style="background-image:url(assets/img/posters/ScreenRec_175211.jpg)"></div>
 <div class="scrim"></div>
-<div class="abs" id="s12-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s12-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="10.839"><source src="assets/footage/phone/ScreenRec_175211_masked.mp4" type="video/mp4"></video></div>
+<div class="abs" id="s12-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s12-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="6.917"><source src="assets/footage/phone/ScreenRec_175211_masked.mp4" type="video/mp4"></video></div>
 <div class="abs" id="s12-big3bg" style="left:0;top:180px;width:1080px;height:284px;background:radial-gradient(60% 100% at 50% 50%,rgba(6,9,16,.82),rgba(6,9,16,0))"></div>
 <div class="big" id="s12-big3" style="top:250px;font-size:104px">comment <span class="ac">EDIT</span></div>
 <div class="sub" id="s12-sub4" style="top:400px">Claude banayega poori reel</div>
 </div>
 <script>
 (function(){
-const S0=79.8667;
+const S0=61.9667;
 const L=t=>Math.max(0,+(t-S0).toFixed(4));
 const tl=gsap.timeline({paused:true});
-tl.fromTo("#s12-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:10.839,ease:"sine.inOut"},0);
+tl.fromTo("#s12-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:6.917,ease:"sine.inOut"},0);
 gsap.set("#s12-card2",{opacity:0});
 tl.fromTo("#s12-card2",{opacity:0,scale:1.0},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},0.000);
-tl.fromTo("#s12-v1",{scale:1.0},{scale:1.06,duration:10.839,ease:"none",transformOrigin:"50% 50%"},0.000);
+tl.fromTo("#s12-v1",{scale:1.0},{scale:1.06,duration:6.917,ease:"none",transformOrigin:"50% 50%"},0.000);
 gsap.set("#s12-big3bg",{opacity:0});
 tl.fromTo("#s12-big3bg",{opacity:0},{opacity:1,duration:0.3},0.450);
 gsap.set("#s12-big3",{opacity:0});

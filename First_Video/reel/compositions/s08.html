@@ -54,28 +54,28 @@
 <div class="vign"></div>
 <div class="bg" id="s08-bg" style="background-image:url(assets/img/posters/claude_tools.jpg)"></div>
 <div class="scrim"></div>
-<div class="card" id="s08-card2" style="left:38px;top:484px;width:1004px;height:644px"><video id="s08-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="6.533"><source src="assets/footage/screen/claude_tools.mp4" type="video/mp4"></video><div class="gloss"></div></div>
+<div class="card" id="s08-card2" style="left:38px;top:484px;width:1004px;height:644px"><video id="s08-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="5.467"><source src="assets/footage/screen/claude_tools.mp4" type="video/mp4"></video><div class="gloss"></div></div>
 <div class="cardlab" id="s08-lab3" style="top:1154px">Claude now controls Edits</div>
 <div class="kick" id="s08-kick4"><span class="n">4</span><span>Connected</span></div>
 <div class="spill ok" id="s08-pill5" style="left:300px;top:250px"><svg viewBox="0 0 24 24" fill="none" stroke="#06260f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>tools connected</span></div>
 </div>
 <script>
 (function(){
-const S0=42.2000;
+const S0=37.3667;
 const L=t=>Math.max(0,+(t-S0).toFixed(4));
 const tl=gsap.timeline({paused:true});
-tl.fromTo("#s08-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:6.533,ease:"sine.inOut"},0);
+tl.fromTo("#s08-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:5.467,ease:"sine.inOut"},0);
 gsap.set("#s08-card2",{opacity:0});
 tl.fromTo("#s08-card2",{opacity:0,scale:0.965},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},0.000);
-tl.fromTo("#s08-v1",{scale:1.0},{scale:1.06,duration:6.533,ease:"none",transformOrigin:"50% 50%"},0.000);
+tl.fromTo("#s08-v1",{scale:1.0},{scale:1.06,duration:5.467,ease:"none",transformOrigin:"50% 50%"},0.000);
 gsap.set("#s08-lab3",{opacity:0});
 tl.fromTo("#s08-lab3",{opacity:0,y:14},{opacity:1,y:0,duration:0.3,ease:"power2.out"},0.250);
 gsap.set("#s08-kick4",{opacity:0});
 tl.fromTo("#s08-kick4",{opacity:0,x:-40},{opacity:1,x:0,duration:0.34,ease:"back.out(1.5)"},0.300);
-tl.to("#s08-kick4",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},6.223);
+tl.to("#s08-kick4",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},5.337);
 gsap.set("#s08-pill5",{opacity:0});
-tl.fromTo("#s08-pill5",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.4,ease:"back.out(2.6)"},4.236);
-tl.to("#s08-pill5",{opacity:0,scale:0.8,duration:0.2},6.223);
+tl.fromTo("#s08-pill5",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.4,ease:"back.out(2.6)"},4.693);
+tl.to("#s08-pill5",{opacity:0,scale:0.8,duration:0.2},5.337);
 window.__timelines["s08"]=tl;
 })();
 </script>

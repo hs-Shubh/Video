@@ -52,25 +52,25 @@
 </style>
 <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
 <div class="vign"></div>
-<div class="abs" id="s04-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s04-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="6.800"><source src="assets/footage/phone/IMG_5905.mp4" type="video/mp4"></video></div>
+<div class="abs" id="s04-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s04-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="4.800"><source src="assets/footage/phone/IMG_5905.mp4" type="video/mp4"></video></div>
 <div class="big" id="s04-big3" style="top:560px;font-size:140px"><span class="ac">4</span> steps</div>
 <div class="sub" id="s04-sub4" style="top:760px">bas itna hi</div>
 <div class="dots" id="s04-dots5" style="top:900px"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div>
 </div>
 <script>
 (function(){
-const S0=21.4333;
+const S0=16.1667;
 const L=t=>Math.max(0,+(t-S0).toFixed(4));
 const tl=gsap.timeline({paused:true});
 gsap.set("#s04-card2",{opacity:0});
 tl.fromTo("#s04-card2",{opacity:0,scale:1.0},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},0.000);
-tl.fromTo("#s04-v1",{scale:1.0},{scale:1.06,duration:6.800,ease:"none",transformOrigin:"50% 50%"},0.000);
+tl.fromTo("#s04-v1",{scale:1.0},{scale:1.06,duration:4.800,ease:"none",transformOrigin:"50% 50%"},0.000);
 gsap.set("#s04-big3",{opacity:0});
 tl.fromTo("#s04-big3",{opacity:0,scale:0.7},{opacity:1,scale:1,duration:0.42,ease:"back.out(2.2)"},0.350);
-tl.to("#s04-big3",{opacity:0,duration:0.22,ease:"power2.in"},6.434);
+tl.to("#s04-big3",{opacity:0,duration:0.22,ease:"power2.in"},4.666);
 gsap.set("#s04-sub4",{opacity:0});
 tl.fromTo("#s04-sub4",{opacity:0,y:18},{opacity:1,y:0,duration:0.34,ease:"power2.out"},0.700);
-tl.to("#s04-sub4",{opacity:0,duration:0.2},6.434);
+tl.to("#s04-sub4",{opacity:0,duration:0.2},4.666);
 gsap.set("#s04-dots5",{opacity:0});
 tl.fromTo("#s04-dots5",{opacity:0,y:12},{opacity:1,y:0,duration:0.3,ease:"power2.out"},0.900);
 window.__timelines["s04"]=tl;

@@ -52,7 +52,7 @@
 </style>
 <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
 <div class="vign"></div>
-<div class="abs" id="s01-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s01-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="5.333"><source src="assets/footage/phone/IMG_5900.mp4" type="video/mp4"></video></div>
+<div class="abs" id="s01-card2" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden"><video id="s01-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="5.533"><source src="assets/footage/phone/IMG_5900.mp4" type="video/mp4"></video></div>
 <div class="kick" id="s01-kick3"><span><span style="color:#FF8A3D">Claude</span> <span class="ac">&times;</span> <span style="color:#F2489E">Edits</span></span></div>
 </div>
 <script>
@@ -62,10 +62,10 @@ const L=t=>Math.max(0,+(t-S0).toFixed(4));
 const tl=gsap.timeline({paused:true});
 gsap.set("#s01-card2",{opacity:0});
 tl.fromTo("#s01-card2",{opacity:0,scale:1.0},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},0.000);
-tl.fromTo("#s01-v1",{scale:1.0},{scale:1.06,duration:5.333,ease:"none",transformOrigin:"50% 50%"},0.000);
+tl.fromTo("#s01-v1",{scale:1.0},{scale:1.06,duration:5.533,ease:"none",transformOrigin:"50% 50%"},0.000);
 gsap.set("#s01-kick3",{opacity:0});
 tl.fromTo("#s01-kick3",{opacity:0,x:-40},{opacity:1,x:0,duration:0.34,ease:"back.out(1.5)"},0.500);
-tl.to("#s01-kick3",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},5.030);
+tl.to("#s01-kick3",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},5.401);
 window.__timelines["s01"]=tl;
 })();
 </script>

@@ -9,7 +9,9 @@ N = int(round(TOTAL * SR))
 meter = pyln.Meter(SR)
 
 # ---- voice: light, natural. high-pass, gentle de-ess, soft 2:1 glue, normalise ----
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', '../voice/voice_v2_trimmed.wav', '-af',
+VOICE_IN = T.get('voice_file', 'voice/voice_v3.wav')
+VOICE_IN = '../' + VOICE_IN if not VOICE_IN.startswith('/') else VOICE_IN
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', VOICE_IN, '-af',
   'highpass=f=75,deesser=i=0.25,acompressor=threshold=-17dB:ratio=2:attack=25:release=240:makeup=2',
   '-ar', '48000', '-ac', '1', 'voice_proc.wav'], check=True)
 v, _ = sf.read('voice_proc.wav')
@@ -63,21 +65,10 @@ def place(fname, t, db):
         out[i:i + L] = x[:L] * 10**(db / 20)
     return out
 
-# (sfx file, time key in plan.sfx, gain dB)
-moments = [
-    ('sting', 'sting1', -15),
-    ('riser', 'riser', -22),
-    ('whoosh', 'whoosh_b02', -19),
-    ('impact', 'impact', -15),
-    ('click', 'toggle', -17),
-    ('chime', 'chime1', -16),
-    ('hit', 'hit', -15),
-    ('sting', 'sting2', -14),
-]
+# full moments list from gen.py: (sfx file, absolute time, gain dB)
 fx = np.zeros(N)
-for fname, key, db in moments:
-    if key in sfxt:
-        fx += place(fname, sfxt[key], db)
+for fname, t, db in sfxt.get('moments', []):
+    fx += place(fname, t, db)
 
 # ---- master: sum, normalise to -14 LUFS, transparent true-peak limit ----
 fade = int(0.004 * SR)

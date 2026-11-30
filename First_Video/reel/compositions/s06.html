@@ -54,28 +54,28 @@
 <div class="vign"></div>
 <div class="bg" id="s06-bg" style="background-image:url(assets/img/posters/edits_settings.jpg)"></div>
 <div class="scrim"></div>
-<div class="card" id="s06-card2" style="left:38px;top:412px;width:1004px;height:787px"><video id="s06-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="4.767"><source src="assets/footage/edits_settings.mp4" type="video/mp4"></video><div class="gloss"></div></div>
+<div class="card" id="s06-card2" style="left:38px;top:412px;width:1004px;height:787px"><video id="s06-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="5.600"><source src="assets/footage/edits_settings.mp4" type="video/mp4"></video><div class="gloss"></div></div>
 <div class="cardlab" id="s06-lab3" style="top:1225px">Settings  ›  Automation  ›  ON</div>
 <div class="kick" id="s06-kick4"><span class="n">2</span><span>Automation ON</span></div>
 <div class="spill acc" id="s06-pill5" style="left:760px;top:250px"><svg viewBox="0 0 24 24" fill="none" stroke="#0B0F18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.6 2.6M15.4 15.4L18 18M6 18l2.6-2.6M15.4 8.6L18 6"/></svg><span>copy</span></div>
 </div>
 <script>
 (function(){
-const S0=33.7000;
+const S0=25.3667;
 const L=t=>Math.max(0,+(t-S0).toFixed(4));
 const tl=gsap.timeline({paused:true});
-tl.fromTo("#s06-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:4.767,ease:"sine.inOut"},0);
+tl.fromTo("#s06-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:5.600,ease:"sine.inOut"},0);
 gsap.set("#s06-card2",{opacity:0});
 tl.fromTo("#s06-card2",{opacity:0,scale:0.965},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},0.000);
-tl.fromTo("#s06-v1",{scale:1.0},{scale:1.06,duration:4.767,ease:"none",transformOrigin:"50% 50%"},0.000);
+tl.fromTo("#s06-v1",{scale:1.0},{scale:1.06,duration:5.600,ease:"none",transformOrigin:"50% 50%"},0.000);
 gsap.set("#s06-lab3",{opacity:0});
 tl.fromTo("#s06-lab3",{opacity:0,y:14},{opacity:1,y:0,duration:0.3,ease:"power2.out"},0.250);
 gsap.set("#s06-kick4",{opacity:0});
 tl.fromTo("#s06-kick4",{opacity:0,x:-40},{opacity:1,x:0,duration:0.34,ease:"back.out(1.5)"},0.300);
-tl.to("#s06-kick4",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},4.502);
+tl.to("#s06-kick4",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},5.374);
 gsap.set("#s06-pill5",{opacity:0});
-tl.fromTo("#s06-pill5",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.4,ease:"back.out(2.6)"},4.692);
-tl.to("#s06-pill5",{opacity:0,scale:0.8,duration:0.2},4.552);
+tl.fromTo("#s06-pill5",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.4,ease:"back.out(2.6)"},4.753);
+tl.to("#s06-pill5",{opacity:0,scale:0.8,duration:0.2},5.424);
 window.__timelines["s06"]=tl;
 })();
 </script>

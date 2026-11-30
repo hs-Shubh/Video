@@ -54,24 +54,24 @@
 <div class="vign"></div>
 <div class="bg" id="s07-bg" style="background-image:url(assets/img/posters/sr_terminal.jpg)"></div>
 <div class="scrim"></div>
-<div class="card" id="s07-card2" style="left:38px;top:392px;width:1004px;height:828px"><video id="s07-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="3.733"><source src="assets/footage/edits/sr_terminal.mp4" type="video/mp4"></video><div class="gloss"></div></div>
+<div class="card" id="s07-card2" style="left:38px;top:392px;width:1004px;height:828px"><video id="s07-v1" class="clip" muted playsinline preload="auto" data-start="0.000" data-duration="6.400"><source src="assets/footage/edits/sr_terminal.mp4" type="video/mp4"></video><div class="gloss"></div></div>
 <div class="cardlab" id="s07-lab3" style="top:1246px">Paste in Terminal  ›  Enter</div>
 <div class="kick" id="s07-kick4"><span class="n">3</span><span>Paste + Enter</span></div>
 </div>
 <script>
 (function(){
-const S0=38.4667;
+const S0=30.9667;
 const L=t=>Math.max(0,+(t-S0).toFixed(4));
 const tl=gsap.timeline({paused:true});
-tl.fromTo("#s07-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:3.733,ease:"sine.inOut"},0);
+tl.fromTo("#s07-bg",{scale:1.06,x:0},{scale:1.12,x:-18,duration:6.400,ease:"sine.inOut"},0);
 gsap.set("#s07-card2",{opacity:0});
 tl.fromTo("#s07-card2",{opacity:0,scale:0.965},{opacity:1,scale:1,duration:0.28,ease:"power2.out"},0.000);
-tl.fromTo("#s07-v1",{scale:1.0},{scale:1.06,duration:3.733,ease:"none",transformOrigin:"50% 50%"},0.000);
+tl.fromTo("#s07-v1",{scale:1.0},{scale:1.06,duration:6.400,ease:"none",transformOrigin:"50% 50%"},0.000);
 gsap.set("#s07-lab3",{opacity:0});
 tl.fromTo("#s07-lab3",{opacity:0,y:14},{opacity:1,y:0,duration:0.3,ease:"power2.out"},0.250);
 gsap.set("#s07-kick4",{opacity:0});
 tl.fromTo("#s07-kick4",{opacity:0,x:-40},{opacity:1,x:0,duration:0.34,ease:"back.out(1.5)"},0.300);
-tl.to("#s07-kick4",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},3.305);
+tl.to("#s07-kick4",{opacity:0,x:-30,duration:0.2,ease:"power2.in"},6.266);
 window.__timelines["s07"]=tl;
 })();
 </script>
