@@ -208,7 +208,7 @@ def build_scene(bid, s0, dur):
 
     elif bid == "B12":  # CTA: comment Edit
         sc.backdrop("ScreenRec_175211")
-        sc.clip(PH + "ScreenRec_175211.mp4", *PVERT, frame="full", push="in")
+        sc.clip(PH + "ScreenRec_175211_masked.mp4", *PVERT, frame="full", push="in")
         sc.big('comment <span class="ac">EDIT</span>', y=250, t=s0 + 0.5, size=104, pop=True, scrim=True)
         sc.sub("Claude banayega poori reel", y=400, t=s0 + 0.9)
 
