@@ -145,7 +145,8 @@ def build_scene(bid, s0, dur):
 
     if bid == "B01":  # Hook
         sc.clip(PH + "IMG_5900.mp4", *P169, frame="full", push="in")
-        sc.kicker("Claude " + '<span class="ac">&times;</span>' + " Edits", t=s0 + 0.5, out=be - 0.2)
+        sc.kicker('<span style="color:#FF8A3D">Claude</span> <span class="ac">&times;</span> <span style="color:#F2489E">Edits</span>',
+                  t=s0 + 0.5, out=be - 0.2)
 
     elif bid == "B02":  # Proof: one prompt, whole reel
         sc.backdrop("IMG_5907")
@@ -285,14 +286,11 @@ for k, ch, t0, t1 in cap_items:
     spans = []
     for j in ch:
         w = ws[j]
-        txt = w["text"] + (w["punct"] if w["punct"] in "?!" else "")
-        spans.append(f'<span id="cw{j}">{S.esc(txt)}</span>')
-    cap_html.append(f'<div class="cap clip" id="cc{k}" data-start="{t0}" data-duration="{round(t1 - t0, 3)}" data-track-index="0"><div class="ci">{" ".join(spans)}</div></div>')
+        txt = w["text"] + (w["punct"] if w["punct"] and w["punct"] in "?!" else "")
+        cls = ' class="hl"' if w["hl"] else ""
+        spans.append(f'<span id="cw{j}"{cls}>{S.esc(txt)}</span>')
+    cap_html.append(f'<div class="cap clip" id="cc{k}" data-start="{t0}" data-duration="{round(t1 - t0, 3)}" data-track-index="0"><div class="ci" id="ci{k}">{" ".join(spans)}</div></div>')
     cj.append(f'tl.fromTo("#ci{k}",{{opacity:0,y:16}},{{opacity:1,y:0,duration:5*F,ease:"power2.out"}},{0 if k == 0 else t0:.3f});')
-    for j in ch:
-        w = ws[j]
-        if w["hl"]:
-            cj.append(f'tl.set("#cw{j}",{{color:"#FF9F1C"}},{max(t0, w["t0"] - Fr):.3f}); tl.set("#cw{j}",{{color:"#ffffff"}},{min(t1, max(w["t1"], w["t0"] + 0.25)):.3f});')
 cj.insert(0, "const F=1/30; const tl=gsap.timeline({paused:true});")
 cj.append(f'tl.set({{}},{{}},{TOTAL - 0.01:.3f});')
 cj.append('window.__timelines["captions"] = tl;')
@@ -300,7 +298,10 @@ cap_css = (S.FONTS +
            "#root{position:absolute;inset:0;overflow:hidden;font-family:Poppins,sans-serif}"
            ".cap{position:absolute;left:90px;width:900px;bottom:366px;text-align:center}"
            ".ci{display:inline-block;font:800 68px/1.12 Poppins,sans-serif;color:#fff;letter-spacing:-.5px;"
-           "-webkit-text-stroke:3px #0B0F18;paint-order:stroke fill;text-shadow:0 5px 16px rgba(0,0,0,.72),0 1px 2px rgba(0,0,0,.9)}")
+           "-webkit-text-stroke:3px #0B0F18;paint-order:stroke fill;text-shadow:0 5px 16px rgba(0,0,0,.72),0 1px 2px rgba(0,0,0,.9)}"
+           ".hl{display:inline-block;background:linear-gradient(90deg,#FF8A3D 0%,#FF5E7E 52%,#F2489E 100%);"
+           "-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:0;text-shadow:none;"
+           "filter:drop-shadow(0 4px 10px rgba(0,0,0,.75)) drop-shadow(0 0 2px rgba(0,0,0,.9))}")
 open(REEL + "/compositions/captions.html", "w").write(
     "<template>\n<style>" + cap_css + "</style>\n"
     '<div id="root" data-composition-id="captions" data-width="1080" data-height="1920">\n'
