@@ -1,0 +1,75 @@
+CLAUDE x INSTAGRAM EDITS: THE COMPLETE SETUP GUIDE
+
+Connect Claude to Instagram Edits once, and after that you just tell Claude
+in one line what reel you want, and it builds it for you on the Edits
+timeline. Here is the whole setup, step by step.
+
+
+WHAT YOU NEED
+
+- A Mac with Apple silicon (M1 or newer). Edits for desktop runs only on these.
+- A Claude plan that includes Claude Code.
+
+
+PART 1: CONNECT CLAUDE TO EDITS (about 5 minutes, one time only)
+
+1. Download Edits.
+   Go to edits.instagram.com/desktop and download Edits for Mac.
+   Open it and log in with your Instagram account.
+
+2. Turn on the automation server.
+   In Edits, open Settings, then Automation.
+   Turn ON "Enable Automation Server".
+
+3. Copy the connect command.
+   On the same screen, under "Connect an AI client", find Claude Code
+   and press the Copy button next to it.
+
+4. Paste it in the Terminal.
+   Open the Terminal app on your Mac. Paste the command and press Enter.
+   Important: this goes in the Terminal, NOT in the Claude chat window.
+   Pasting it into the chat is the most common mistake and it will not connect.
+
+5. Restart Claude.
+   Quit Claude completely (Cmd + Q), then open it again.
+   A full quit and reopen is what loads the new connection.
+
+6. Check that it worked.
+   In Claude, ask: What tools does Edits have?
+   If Claude replies with a list of Edits tools, you are connected.
+
+
+PART 2: MAKE YOUR REEL (the fun part)
+
+Put the clips you want to use into one folder on your Mac.
+Then tell Claude one line, for example:
+
+   In Edits, make a 9:16 vertical video from the clips in this folder,
+   under 60 seconds, with subtitles at the bottom and an upbeat track
+   from the library.
+
+Claude builds it straight onto the Edits timeline: clips in order,
+subtitles, and music. Adjust anything you want by hand, then post it.
+
+
+PART 3: IF IT GETS STUCK (three quick fixes)
+
+1. Claude cannot see the Edits tools.
+   Quit Claude completely and open it again.
+
+2. The command went into the Claude chat by mistake.
+   Run it in the Terminal instead, then restart Claude.
+
+3. Edits is sitting on its home screen.
+   Open a project first. The automation tools only appear inside a project.
+
+
+ONE SAFETY NOTE
+
+Your Edits Access Token is private. Never show it on screen, never screen
+record it, and never share it with anyone. If it ever leaks, open
+Settings, then Automation, and press Regenerate to make a new one.
+
+
+That is the whole setup. One connection, then one line whenever you want a
+reel. Have fun with it.
